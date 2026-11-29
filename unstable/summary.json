@@ -1,107 +1,107 @@
 {
   "buckets": {
-    "clean": 1081059,
-    "not_real_macho": 608366,
+    "clean": 1195318,
+    "not_real_macho": 660372,
     "other_sig_invalid": 3,
-    "page_hash_mismatch": 176,
-    "unsigned": 125959
+    "page_hash_mismatch": 181,
+    "unsigned": 142236
   },
   "buckets_by_arch": {
     "arm": {
-      "not_real_macho": 34,
-      "unsigned": 527
+      "not_real_macho": 37,
+      "unsigned": 592
     },
     "arm64": {
-      "clean": 1058173,
-      "not_real_macho": 341,
-      "page_hash_mismatch": 176,
-      "unsigned": 90729
+      "clean": 1170241,
+      "not_real_macho": 383,
+      "page_hash_mismatch": 181,
+      "unsigned": 104114
     },
     "arm64e": {
-      "clean": 117,
-      "not_real_macho": 138
+      "clean": 148,
+      "not_real_macho": 164
     },
     "cpu_0x00000000/0x00000000": {
       "unsigned": 9
     },
     "cpu_0x00000001/0x00000000": {
-      "clean": 6
+      "clean": 7
     },
     "cpu_0x00000002/0x00000000": {
-      "not_real_macho": 6
+      "not_real_macho": 7
     },
     "cpu_0x00000004/0x00000000": {
-      "unsigned": 6
+      "unsigned": 7
     },
     "cpu_0x00000005/0x00000000": {
-      "not_real_macho": 6
+      "not_real_macho": 7
     },
     "cpu_0x00000012/0x00000000": {
-      "not_real_macho": 409
+      "not_real_macho": 471
     },
     "cpu_0x00000012/0x0000000a": {
-      "not_real_macho": 57
+      "not_real_macho": 65
     },
     "cpu_0x00000012/0x00000064": {
-      "not_real_macho": 6
+      "not_real_macho": 7
     },
     "cpu_0x00000148/0x00000003": {
       "unsigned": 1
     },
     "cpu_0x01000012/0x00000000": {
-      "not_real_macho": 181
+      "not_real_macho": 205
     },
     "cpu_0x01000012/0x80000000": {
       "not_real_macho": 6
     },
     "cpu_0x01000017/0x00000008": {
-      "not_real_macho": 3
+      "not_real_macho": 4
     },
     "cpu_0x01000017/0x0000000d": {
-      "not_real_macho": 3
+      "not_real_macho": 4
     },
     "cpu_0x81000007/0x00000003": {
       "unsigned": 5
     },
     "i386": {
-      "clean": 493,
-      "not_real_macho": 47,
+      "clean": 569,
+      "not_real_macho": 50,
       "other_sig_invalid": 1,
-      "unsigned": 1370
+      "unsigned": 1508
     },
     "unknown": {
-      "not_real_macho": 606713
+      "not_real_macho": 658485
     },
     "x86_64": {
-      "clean": 22270,
-      "not_real_macho": 416,
+      "clean": 24353,
+      "not_real_macho": 477,
       "other_sig_invalid": 2,
-      "unsigned": 33312
+      "unsigned": 36000
     }
   },
-  "channel_label": "nixpkgs-unstable @ 619c39f6eac5 (2026-11-28)",
+  "channel_label": "nixpkgs-unstable @ 89db5ee865db (2026-11-29)",
   "coverage": {
-    "not_real_macho": 608366,
+    "not_real_macho": 660372,
     "page_size_zero_cds": 0,
     "scanner_errors": 0,
     "sha1_only_cds": 0
   },
-  "generated_at": "2026-11-28 07:22:43 UTC",
+  "generated_at": "2026-11-29 07:46:11 UTC",
   "other_sig_invalid": {
     "packages": 1,
     "slices": 3
   },
   "page_hash_mismatch": {
     "by_signature_class": {
-      "B7-real": 21,
-      "C2": 78,
-      "L": 77
+      "B7-real": 22,
+      "C2": 79,
+      "L": 80
     },
     "by_signer": {
-      "codesign_signed": 99,
-      "linker_signed": 77
+      "codesign_signed": 101,
+      "linker_signed": 80
     },
-    "packages": 112,
+    "packages": 117,
     "packages_list": [
       "blockbench-5.2.2",
       "filen-cli-0.0.36",
@@ -147,35 +147,35 @@
       "vscode-extension-kilocode-Kilo-Code-7.7.9",
       "vscode-extension-kilocode-Kilo-Code-7.8.3"
     ],
-    "slices": 176
+    "slices": 181
   },
   "paths_by_status": {
     "fetch_error": 19,
-    "ok": 2739967,
+    "ok": 3066383,
     "parse_error": 45
   },
-  "paths_scanned": 2740031,
+  "paths_scanned": 3066447,
   "slices_by_arch": {
-    "arm": 561,
-    "arm64": 1149419,
-    "arm64e": 255,
+    "arm": 629,
+    "arm64": 1274919,
+    "arm64e": 312,
     "cpu_0x00000000/0x00000000": 9,
-    "cpu_0x00000001/0x00000000": 6,
-    "cpu_0x00000002/0x00000000": 6,
-    "cpu_0x00000004/0x00000000": 6,
-    "cpu_0x00000005/0x00000000": 6,
-    "cpu_0x00000012/0x00000000": 409,
-    "cpu_0x00000012/0x0000000a": 57,
-    "cpu_0x00000012/0x00000064": 6,
+    "cpu_0x00000001/0x00000000": 7,
+    "cpu_0x00000002/0x00000000": 7,
+    "cpu_0x00000004/0x00000000": 7,
+    "cpu_0x00000005/0x00000000": 7,
+    "cpu_0x00000012/0x00000000": 471,
+    "cpu_0x00000012/0x0000000a": 65,
+    "cpu_0x00000012/0x00000064": 7,
     "cpu_0x00000148/0x00000003": 1,
-    "cpu_0x01000012/0x00000000": 181,
+    "cpu_0x01000012/0x00000000": 205,
     "cpu_0x01000012/0x80000000": 6,
-    "cpu_0x01000017/0x00000008": 3,
-    "cpu_0x01000017/0x0000000d": 3,
+    "cpu_0x01000017/0x00000008": 4,
+    "cpu_0x01000017/0x0000000d": 4,
     "cpu_0x81000007/0x00000003": 5,
-    "i386": 1911,
-    "unknown": 606713,
-    "x86_64": 56000
+    "i386": 2128,
+    "unknown": 658485,
+    "x86_64": 60832
   },
-  "slices_total": 1815563
+  "slices_total": 1998110
 }

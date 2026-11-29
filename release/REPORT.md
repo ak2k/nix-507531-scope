@@ -1,13 +1,13 @@
-# NixOS/nixpkgs#507531 cache scan — release-26.05 @ b2af9429bfe9 (2026-11-28)
+# NixOS/nixpkgs#507531 cache scan — release-26.05 @ 0732118be1a7 (2026-11-29)
 
-Generated: 2026-11-28 07:21:40 UTC
+Generated: 2026-11-29 07:45:24 UTC
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| Store paths scanned | 856,047 |
-| Mach-O slices parsed | 920,132 |
+| Store paths scanned | 856,194 |
+| Mach-O slices parsed | 920,289 |
 | Page-hash mismatches (slices) | 197 |
 | Page-hash mismatches (distinct packages) | 85 |
 |   of which linker-signed (flags=0x20002) | 61 |
@@ -22,9 +22,9 @@ Generated: 2026-11-28 07:21:40 UTC
 
 | Arch | Slices scanned | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned | Noise |
 |---|---:|---:|---:|---:|---:|---:|
-| `arm64` | 866,557 | 197 | 0 | 797,471 | 68,815 | 74 |
+| `arm64` | 866,706 | 197 | 0 | 797,620 | 68,815 | 74 |
 | `arm64e` | 394 | 0 | 0 | 128 | 0 | 266 |
-| `x86_64` | 25,324 | 0 | 0 | 16,382 | 8,651 | 291 |
+| `x86_64` | 25,332 | 0 | 0 | 16,390 | 8,651 | 291 |
 | `i386` | 654 | 0 | 0 | 385 | 261 | 8 |
 | other/legacy (11 arch codes) | 27,203 | 0 | 0 | 27 | 55 | 27,121 |
 
@@ -32,10 +32,10 @@ Generated: 2026-11-28 07:21:40 UTC
 
 | Kind | Slices | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned |
 |---|---:|---:|---:|---:|---:|
-| thin | 869,632 | 71 | 0 | 793,762 | 75,785 |
-| fat | 50,500 | 126 | 0 | 20,631 | 1,997 |
+| thin | 869,787 | 71 | 0 | 793,917 | 75,785 |
+| fat | 50,502 | 126 | 0 | 20,633 | 1,997 |
 
-Unique fat binary files: 38,466 in 2,346 packages. 14 of those packages contain at least one failing fat slice.
+Unique fat binary files: 38,467 in 2,347 packages. 14 of those packages contain at least one failing fat slice.
 
 ## Failing packages (page-hash mismatch)
 
@@ -135,7 +135,7 @@ Sorted alphabetically by package name.
 |---|---:|
 | `page_hash_mismatch` | 197 |
 | `other_sig_invalid` | 0 |
-| `clean` (signed, verified) | 814,393 |
+| `clean` (signed, verified) | 814,550 |
 | `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 77,782 |
 | `not_real_macho` (Java .class, PPC big-endian, etc.) | 27,760 |
 | `scanner_error` | 0 |
