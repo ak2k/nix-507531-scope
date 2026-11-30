@@ -1,21 +1,21 @@
 {
   "buckets": {
-    "clean": 1195318,
-    "not_real_macho": 660372,
+    "clean": 1200898,
+    "not_real_macho": 660914,
     "other_sig_invalid": 3,
-    "page_hash_mismatch": 181,
-    "unsigned": 142236
+    "page_hash_mismatch": 183,
+    "unsigned": 142662
   },
   "buckets_by_arch": {
     "arm": {
-      "not_real_macho": 37,
+      "not_real_macho": 40,
       "unsigned": 592
     },
     "arm64": {
-      "clean": 1170241,
-      "not_real_macho": 383,
-      "page_hash_mismatch": 181,
-      "unsigned": 104114
+      "clean": 1175632,
+      "not_real_macho": 388,
+      "page_hash_mismatch": 183,
+      "unsigned": 104389
     },
     "arm64e": {
       "clean": 148,
@@ -65,43 +65,43 @@
     },
     "i386": {
       "clean": 569,
-      "not_real_macho": 50,
+      "not_real_macho": 53,
       "other_sig_invalid": 1,
-      "unsigned": 1508
+      "unsigned": 1510
     },
     "unknown": {
-      "not_real_macho": 658485
+      "not_real_macho": 659011
     },
     "x86_64": {
-      "clean": 24353,
-      "not_real_macho": 477,
+      "clean": 24542,
+      "not_real_macho": 482,
       "other_sig_invalid": 2,
-      "unsigned": 36000
+      "unsigned": 36149
     }
   },
-  "channel_label": "nixpkgs-unstable @ 89db5ee865db (2026-11-29)",
+  "channel_label": "nixpkgs-unstable @ d9479961b0aa (2026-11-30)",
   "coverage": {
-    "not_real_macho": 660372,
+    "not_real_macho": 660914,
     "page_size_zero_cds": 0,
     "scanner_errors": 0,
     "sha1_only_cds": 0
   },
-  "generated_at": "2026-11-29 07:46:11 UTC",
+  "generated_at": "2026-11-30 07:43:40 UTC",
   "other_sig_invalid": {
     "packages": 1,
     "slices": 3
   },
   "page_hash_mismatch": {
     "by_signature_class": {
-      "B7-real": 22,
+      "B7-real": 23,
       "C2": 79,
-      "L": 80
+      "L": 81
     },
     "by_signer": {
-      "codesign_signed": 101,
-      "linker_signed": 80
+      "codesign_signed": 102,
+      "linker_signed": 81
     },
-    "packages": 117,
+    "packages": 119,
     "packages_list": [
       "blockbench-5.2.2",
       "filen-cli-0.0.36",
@@ -141,23 +141,24 @@
       "teams-for-linux-2.27.0",
       "teams-for-linux-2.29.0",
       "teams-for-linux-2.32.1",
+      "teams-for-linux-2.33.1",
       "vscode-extension-kilocode-Kilo-Code-7.4.16",
       "vscode-extension-kilocode-Kilo-Code-7.5.9",
       "vscode-extension-kilocode-Kilo-Code-7.6.2",
       "vscode-extension-kilocode-Kilo-Code-7.7.9",
       "vscode-extension-kilocode-Kilo-Code-7.8.3"
     ],
-    "slices": 181
+    "slices": 183
   },
   "paths_by_status": {
     "fetch_error": 19,
-    "ok": 3066383,
+    "ok": 3071868,
     "parse_error": 45
   },
-  "paths_scanned": 3066447,
+  "paths_scanned": 3071932,
   "slices_by_arch": {
-    "arm": 629,
-    "arm64": 1274919,
+    "arm": 632,
+    "arm64": 1280592,
     "arm64e": 312,
     "cpu_0x00000000/0x00000000": 9,
     "cpu_0x00000001/0x00000000": 7,
@@ -173,9 +174,9 @@
     "cpu_0x01000017/0x00000008": 4,
     "cpu_0x01000017/0x0000000d": 4,
     "cpu_0x81000007/0x00000003": 5,
-    "i386": 2128,
-    "unknown": 658485,
-    "x86_64": 60832
+    "i386": 2133,
+    "unknown": 659011,
+    "x86_64": 61175
   },
-  "slices_total": 1998110
+  "slices_total": 2004660
 }
