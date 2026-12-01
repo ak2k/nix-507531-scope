@@ -1,10 +1,10 @@
 {
   "buckets": {
-    "clean": 1200898,
-    "not_real_macho": 660914,
+    "clean": 1202395,
+    "not_real_macho": 660918,
     "other_sig_invalid": 3,
     "page_hash_mismatch": 183,
-    "unsigned": 142662
+    "unsigned": 142783
   },
   "buckets_by_arch": {
     "arm": {
@@ -12,13 +12,13 @@
       "unsigned": 592
     },
     "arm64": {
-      "clean": 1175632,
+      "clean": 1177011,
       "not_real_macho": 388,
       "page_hash_mismatch": 183,
-      "unsigned": 104389
+      "unsigned": 104429
     },
     "arm64e": {
-      "clean": 148,
+      "clean": 149,
       "not_real_macho": 164
     },
     "cpu_0x00000000/0x00000000": {
@@ -70,23 +70,23 @@
       "unsigned": 1510
     },
     "unknown": {
-      "not_real_macho": 659011
+      "not_real_macho": 659015
     },
     "x86_64": {
-      "clean": 24542,
+      "clean": 24659,
       "not_real_macho": 482,
       "other_sig_invalid": 2,
-      "unsigned": 36149
+      "unsigned": 36230
     }
   },
-  "channel_label": "nixpkgs-unstable @ d9479961b0aa (2026-11-30)",
+  "channel_label": "nixpkgs-unstable @ 7687e73ff439 (2026-12-01)",
   "coverage": {
-    "not_real_macho": 660914,
+    "not_real_macho": 660918,
     "page_size_zero_cds": 0,
     "scanner_errors": 0,
     "sha1_only_cds": 0
   },
-  "generated_at": "2026-11-30 07:43:40 UTC",
+  "generated_at": "2026-12-01 07:42:18 UTC",
   "other_sig_invalid": {
     "packages": 1,
     "slices": 3
@@ -152,14 +152,14 @@
   },
   "paths_by_status": {
     "fetch_error": 19,
-    "ok": 3071868,
+    "ok": 3075246,
     "parse_error": 45
   },
-  "paths_scanned": 3071932,
+  "paths_scanned": 3075310,
   "slices_by_arch": {
     "arm": 632,
-    "arm64": 1280592,
-    "arm64e": 312,
+    "arm64": 1282011,
+    "arm64e": 313,
     "cpu_0x00000000/0x00000000": 9,
     "cpu_0x00000001/0x00000000": 7,
     "cpu_0x00000002/0x00000000": 7,
@@ -175,8 +175,8 @@
     "cpu_0x01000017/0x0000000d": 4,
     "cpu_0x81000007/0x00000003": 5,
     "i386": 2133,
-    "unknown": 659011,
-    "x86_64": 61175
+    "unknown": 659015,
+    "x86_64": 61373
   },
-  "slices_total": 2004660
+  "slices_total": 2006282
 }
