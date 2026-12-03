@@ -1,17 +1,17 @@
-# NixOS/nixpkgs#507531 cache scan — nixpkgs-unstable @ 19160084b0cc (2026-12-02)
+# NixOS/nixpkgs#507531 cache scan — nixpkgs-unstable @ 478c8314389e (2026-12-03)
 
-Generated: 2026-12-02 07:42:42 UTC
+Generated: 2026-12-03 07:42:38 UTC
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| Store paths scanned | 3,080,154 |
-| Mach-O slices parsed | 2,010,124 |
-| Page-hash mismatches (slices) | 183 |
-| Page-hash mismatches (distinct packages) | 119 |
+| Store paths scanned | 3,084,494 |
+| Mach-O slices parsed | 2,020,524 |
+| Page-hash mismatches (slices) | 184 |
+| Page-hash mismatches (distinct packages) | 120 |
 |   of which linker-signed (flags=0x20002) | 81 |
-|   of which codesign-signed (flags=0x2) | 102 |
+|   of which codesign-signed (flags=0x2) | 103 |
 | Other signature-invalid (slices) | 3 |
 | Other signature-invalid (distinct packages) | 1 |
 | Type 2 — binaries linking a failing dylib | 0 |
@@ -22,20 +22,20 @@ Generated: 2026-12-02 07:42:42 UTC
 
 | Arch | Slices scanned | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned | Noise |
 |---|---:|---:|---:|---:|---:|---:|
-| `arm64` | 1,285,810 | 183 | 0 | 1,180,785 | 104,454 | 388 |
-| `arm64e` | 314 | 0 | 0 | 150 | 0 | 164 |
-| `x86_64` | 61,415 | 0 | 2 | 24,666 | 36,265 | 482 |
+| `arm64` | 1,284,006 | 184 | 0 | 1,178,773 | 104,655 | 394 |
+| `arm64e` | 313 | 0 | 0 | 149 | 0 | 164 |
+| `x86_64` | 61,644 | 0 | 2 | 24,678 | 36,476 | 488 |
 | `i386` | 2,133 | 0 | 1 | 569 | 1,510 | 53 |
-| other/legacy (16 arch codes) | 660,452 | 0 | 0 | 7 | 614 | 659,831 |
+| other/legacy (16 arch codes) | 672,428 | 0 | 0 | 7 | 614 | 671,807 |
 
 ## Fat vs thin Mach-O
 
 | Kind | Slices | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned |
 |---|---:|---:|---:|---:|---:|
-| thin | 1,301,015 | 111 | 3 | 1,166,314 | 133,588 |
-| fat | 709,109 | 72 | 0 | 39,863 | 9,255 |
+| thin | 1,299,334 | 112 | 3 | 1,164,259 | 133,961 |
+| fat | 721,190 | 72 | 0 | 39,917 | 9,294 |
 
-Unique fat binary files: 683,503 in 7,633 packages. 8 of those packages contain at least one failing fat slice.
+Unique fat binary files: 695,532 in 7,662 packages. 8 of those packages contain at least one failing fat slice.
 
 ## Failing packages (page-hash mismatch)
 
@@ -95,6 +95,7 @@ Sorted alphabetically by package name.
 | renovate-44.247.1 | 1 | `/nix/store/7ng706hyvxvi7pkcl0kc999k93f41iw3-renovate-44.247.1` |
 | renovate-44.247.1 | 1 | `/nix/store/afibnwg6aya5q83nxmb9hvxiyy2wh4vj-renovate-44.247.1` |
 | renovate-44.247.1 | 1 | `/nix/store/fiswmyv4jhb7qfyzpamplhr1043ibfhm-renovate-44.247.1` |
+| renovate-44.247.1 | 1 | `/nix/store/mb9j4zk9qp7x53bff8357wxklgaxl2nj-renovate-44.247.1` |
 | renovate-44.37.1 | 1 | `/nix/store/fzrbllw3wdv2c78h26wmhvw13gg43pym-renovate-44.37.1` |
 | renovate-44.37.1 | 1 | `/nix/store/gbyl4z0pasqy2c4lrgghdyx4jayb1cqi-renovate-44.37.1` |
 | renovate-44.37.1 | 1 | `/nix/store/gqfmfrh2clzjgc705ync1c6jvrscgjm0-renovate-44.37.1` |
@@ -175,11 +176,11 @@ Slices where the scanner found a structural signature problem (not a page-hash m
 
 | Category | Count |
 |---|---:|
-| `page_hash_mismatch` | 183 |
+| `page_hash_mismatch` | 184 |
 | `other_sig_invalid` | 3 |
-| `clean` (signed, verified) | 1,206,177 |
-| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 142,843 |
-| `not_real_macho` (Java .class, PPC big-endian, etc.) | 660,918 |
+| `clean` (signed, verified) | 1,204,176 |
+| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 143,255 |
+| `not_real_macho` (Java .class, PPC big-endian, etc.) | 672,906 |
 | `scanner_error` | 0 |
 
 ## Load-time transitive broken binaries
@@ -205,7 +206,7 @@ Default view excludes `propagatedBuildInputs` / `propagatedNativeBuildInputs` ed
 | Packages with failing seeds in declared build/check inputs (default view) | 0 |
 | Total direct-edge rows (default view) | 0 |
 | Total rows including propagated edges | 0 |
-| Distinct failing seeds | 119 |
+| Distinct failing seeds | 120 |
 
 Full detail: [`build-time-dependents.csv`](build-time-dependents.csv) (one row per `(dependent, edge_kind, seed)` tuple; `in_default_view=true` marks default-filter rows).
 

@@ -1,10 +1,10 @@
 {
   "buckets": {
-    "clean": 1206177,
-    "not_real_macho": 660918,
+    "clean": 1204176,
+    "not_real_macho": 672906,
     "other_sig_invalid": 3,
-    "page_hash_mismatch": 183,
-    "unsigned": 142843
+    "page_hash_mismatch": 184,
+    "unsigned": 143255
   },
   "buckets_by_arch": {
     "arm": {
@@ -12,13 +12,13 @@
       "unsigned": 592
     },
     "arm64": {
-      "clean": 1180785,
-      "not_real_macho": 388,
-      "page_hash_mismatch": 183,
-      "unsigned": 104454
+      "clean": 1178773,
+      "not_real_macho": 394,
+      "page_hash_mismatch": 184,
+      "unsigned": 104655
     },
     "arm64e": {
-      "clean": 150,
+      "clean": 149,
       "not_real_macho": 164
     },
     "cpu_0x00000000/0x00000000": {
@@ -70,38 +70,38 @@
       "unsigned": 1510
     },
     "unknown": {
-      "not_real_macho": 659015
+      "not_real_macho": 670991
     },
     "x86_64": {
-      "clean": 24666,
-      "not_real_macho": 482,
+      "clean": 24678,
+      "not_real_macho": 488,
       "other_sig_invalid": 2,
-      "unsigned": 36265
+      "unsigned": 36476
     }
   },
-  "channel_label": "nixpkgs-unstable @ 19160084b0cc (2026-12-02)",
+  "channel_label": "nixpkgs-unstable @ 478c8314389e (2026-12-03)",
   "coverage": {
-    "not_real_macho": 660918,
+    "not_real_macho": 672906,
     "page_size_zero_cds": 0,
     "scanner_errors": 0,
     "sha1_only_cds": 0
   },
-  "generated_at": "2026-12-02 07:42:42 UTC",
+  "generated_at": "2026-12-03 07:42:38 UTC",
   "other_sig_invalid": {
     "packages": 1,
     "slices": 3
   },
   "page_hash_mismatch": {
     "by_signature_class": {
-      "B7-real": 23,
+      "B7-real": 24,
       "C2": 79,
       "L": 81
     },
     "by_signer": {
-      "codesign_signed": 102,
+      "codesign_signed": 103,
       "linker_signed": 81
     },
-    "packages": 119,
+    "packages": 120,
     "packages_list": [
       "blockbench-5.2.2",
       "filen-cli-0.0.36",
@@ -148,18 +148,18 @@
       "vscode-extension-kilocode-Kilo-Code-7.7.9",
       "vscode-extension-kilocode-Kilo-Code-7.8.3"
     ],
-    "slices": 183
+    "slices": 184
   },
   "paths_by_status": {
-    "fetch_error": 65,
-    "ok": 3080062,
-    "parse_error": 27
+    "fetch_error": 19,
+    "ok": 3084430,
+    "parse_error": 45
   },
-  "paths_scanned": 3080154,
+  "paths_scanned": 3084494,
   "slices_by_arch": {
     "arm": 632,
-    "arm64": 1285810,
-    "arm64e": 314,
+    "arm64": 1284006,
+    "arm64e": 313,
     "cpu_0x00000000/0x00000000": 9,
     "cpu_0x00000001/0x00000000": 7,
     "cpu_0x00000002/0x00000000": 7,
@@ -175,8 +175,8 @@
     "cpu_0x01000017/0x0000000d": 4,
     "cpu_0x81000007/0x00000003": 5,
     "i386": 2133,
-    "unknown": 659015,
-    "x86_64": 61415
+    "unknown": 670991,
+    "x86_64": 61644
   },
-  "slices_total": 2010124
+  "slices_total": 2020524
 }

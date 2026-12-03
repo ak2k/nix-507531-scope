@@ -1,6 +1,6 @@
-# NixOS/nixpkgs#507531 cache scan — nixpkgs-26.05-darwin @ 38ecf12a3830 (2026-12-02)
+# NixOS/nixpkgs#507531 cache scan — nixpkgs-26.05-darwin @ 38ecf12a3830 (2026-12-03)
 
-Generated: 2026-12-02 07:41:37 UTC
+Generated: 2026-12-03 07:40:58 UTC
 
 ## Summary
 
