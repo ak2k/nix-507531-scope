@@ -1,6 +1,6 @@
 # NixOS/nixpkgs#507531 darwin Mach-O page-hash scope
 
-Generated: 2026-12-03 08:20:01 UTC
+Generated: 2026-12-04 07:51:39 UTC
 
 Daily scan across three darwin caches of the [NixOS/nixpkgs#507531](https://github.com/NixOS/nixpkgs/issues/507531) page-hash bug. Fix PR: [NixOS/nix#15638](https://github.com/NixOS/nix/pull/15638).
 
@@ -36,9 +36,9 @@ The bug's effect surfaces in three types of failure. Each type's membership and 
 
 | | darwin | release | unstable |
 |---|---:|---:|---:|
-| Channel label | nixpkgs-26.05-darwin @ 38ecf12a3830 (2026-12-03) | release-26.05 @ adc03b36881d (2026-12-03) | nixpkgs-unstable @ 478c8314389e (2026-12-03) |
-| Paths scanned | 1,195,839 | 857,212 | 3,084,494 |
-| Mach-O slices | 1,777,954 | 921,091 | 2,020,524 |
+| Channel label | nixpkgs-26.05-darwin @ 52927b39db33 (2026-12-04) | release-26.05 @ 3336f885d2fb (2026-12-04) | nixpkgs-unstable @ 478c8314389e (2026-12-04) |
+| Paths scanned | 1,195,845 | 857,293 | 3,084,494 |
+| Mach-O slices | 1,778,035 | 921,223 | 2,020,524 |
 
 ## Direct-failure slices by signature shape
 
@@ -112,9 +112,9 @@ Flat alphabetical list of every package implicated by any tier, across all lanes
 
 ## Drill-downs
 
-- [darwin channel report](darwin/REPORT.md) — `nixpkgs-26.05-darwin @ 38ecf12a3830 (2026-12-03)`
-- [release channel report](release/REPORT.md) — `release-26.05 @ adc03b36881d (2026-12-03)`
-- [unstable channel report](unstable/REPORT.md) — `nixpkgs-unstable @ 478c8314389e (2026-12-03)`
+- [darwin channel report](darwin/REPORT.md) — `nixpkgs-26.05-darwin @ 52927b39db33 (2026-12-04)`
+- [release channel report](release/REPORT.md) — `release-26.05 @ 3336f885d2fb (2026-12-04)`
+- [unstable channel report](unstable/REPORT.md) — `nixpkgs-unstable @ 478c8314389e (2026-12-04)`
 - [Scanner source](scripts/scan-darwin-cache.py)
 - [Type 2 analyzer](scripts/compute-load-time-dependents.py)
 - [Type 3 analyzer](scripts/compute-build-time-dependents.py)

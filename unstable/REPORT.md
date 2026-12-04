@@ -1,6 +1,6 @@
-# NixOS/nixpkgs#507531 cache scan — nixpkgs-unstable @ 478c8314389e (2026-12-03)
+# NixOS/nixpkgs#507531 cache scan — nixpkgs-unstable @ 478c8314389e (2026-12-04)
 
-Generated: 2026-12-03 07:42:38 UTC
+Generated: 2026-12-04 07:17:58 UTC
 
 ## Summary
 
