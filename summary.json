@@ -2,10 +2,10 @@
   "channels": {
     "darwin": {
       "buckets": {
-        "clean": 850926,
+        "clean": 851031,
         "not_real_macho": 53681,
         "page_hash_mismatch": 424,
-        "unsigned": 873004
+        "unsigned": 873107
       },
       "buckets_by_arch": {
         "arm": {
@@ -13,7 +13,7 @@
           "unsigned": 42
         },
         "arm64": {
-          "clean": 789572,
+          "clean": 789676,
           "not_real_macho": 156,
           "page_hash_mismatch": 237,
           "unsigned": 69520
@@ -58,10 +58,10 @@
           "not_real_macho": 51970
         },
         "x86_64": {
-          "clean": 60372,
+          "clean": 60373,
           "not_real_macho": 379,
           "page_hash_mismatch": 187,
-          "unsigned": 802856
+          "unsigned": 802959
         }
       },
       "build_time_dependents": {
@@ -90,14 +90,14 @@
         "rows_in_default_view": 1,
         "total_rows": 1
       },
-      "channel_label": "nixpkgs-26.05-darwin @ 52927b39db33 (2026-12-04)",
+      "channel_label": "nixpkgs-26.05-darwin @ fc11a332bbf0 (2026-12-05)",
       "coverage": {
         "not_real_macho": 53681,
         "page_size_zero_cds": 0,
         "scanner_errors": 0,
         "sha1_only_cds": 0
       },
-      "generated_at": "2026-12-04 07:16:28 UTC",
+      "generated_at": "2026-12-05 07:17:01 UTC",
       "load_time_transitive": {
         "by_seed_package": {},
         "dependent_packages": [],
@@ -150,13 +150,13 @@
       },
       "paths_by_status": {
         "fetch_error": 2,
-        "ok": 1195835,
+        "ok": 1195961,
         "parse_error": 8
       },
-      "paths_scanned": 1195845,
+      "paths_scanned": 1195971,
       "slices_by_arch": {
         "arm": 56,
-        "arm64": 859485,
+        "arm64": 859589,
         "arm64e": 455,
         "cpu_0x00000001/0x00000000": 14,
         "cpu_0x00000002/0x00000000": 14,
@@ -169,13 +169,13 @@
         "cpu_0x01000012/0x80000000": 14,
         "i386": 1379,
         "unknown": 51970,
-        "x86_64": 863794
+        "x86_64": 863898
       },
-      "slices_total": 1778035
+      "slices_total": 1778243
     },
     "release": {
       "buckets": {
-        "clean": 815359,
+        "clean": 815410,
         "not_real_macho": 27760,
         "page_hash_mismatch": 197,
         "unsigned": 77907
@@ -187,7 +187,7 @@
           "unsigned": 49
         },
         "arm64": {
-          "clean": 798428,
+          "clean": 798470,
           "not_real_macho": 74,
           "page_hash_mismatch": 197,
           "unsigned": 68932
@@ -232,7 +232,7 @@
           "not_real_macho": 26699
         },
         "x86_64": {
-          "clean": 16391,
+          "clean": 16400,
           "not_real_macho": 291,
           "unsigned": 8659
         }
@@ -263,14 +263,14 @@
         "rows_in_default_view": 1,
         "total_rows": 1
       },
-      "channel_label": "release-26.05 @ 3336f885d2fb (2026-12-04)",
+      "channel_label": "release-26.05 @ b00616a88571 (2026-12-05)",
       "coverage": {
         "not_real_macho": 27760,
         "page_size_zero_cds": 0,
         "scanner_errors": 0,
         "sha1_only_cds": 0
       },
-      "generated_at": "2026-12-04 07:16:43 UTC",
+      "generated_at": "2026-12-05 07:17:15 UTC",
       "load_time_transitive": {
         "by_seed_package": {},
         "dependent_packages": [],
@@ -320,14 +320,14 @@
       },
       "paths_by_status": {
         "fetch_error": 2,
-        "no_narinfo": 219517,
-        "ok": 637768,
+        "no_narinfo": 219514,
+        "ok": 637785,
         "parse_error": 6
       },
-      "paths_scanned": 857293,
+      "paths_scanned": 857307,
       "slices_by_arch": {
         "arm": 78,
-        "arm64": 867631,
+        "arm64": 867673,
         "arm64e": 394,
         "cpu_0x00000001/0x00000000": 6,
         "cpu_0x00000002/0x00000000": 6,
@@ -340,9 +340,9 @@
         "cpu_0x01000012/0x80000000": 7,
         "i386": 654,
         "unknown": 26699,
-        "x86_64": 25341
+        "x86_64": 25350
       },
-      "slices_total": 921223
+      "slices_total": 921274
     },
     "unstable": {
       "buckets": {
@@ -441,14 +441,14 @@
         "rows_in_default_view": 0,
         "total_rows": 0
       },
-      "channel_label": "nixpkgs-unstable @ 478c8314389e (2026-12-04)",
+      "channel_label": "nixpkgs-unstable @ 478c8314389e (2026-12-05)",
       "coverage": {
         "not_real_macho": 672906,
         "page_size_zero_cds": 0,
         "scanner_errors": 0,
         "sha1_only_cds": 0
       },
-      "generated_at": "2026-12-04 07:17:58 UTC",
+      "generated_at": "2026-12-05 07:18:13 UTC",
       "load_time_transitive": {
         "by_seed_package": {},
         "dependent_packages": [],
@@ -552,7 +552,7 @@
       "slices_total": 2020524
     }
   },
-  "generated_at": "2026-12-04 07:51:39 UTC",
+  "generated_at": "2026-12-05 07:59:11 UTC",
   "page_hash_mismatch": {
     "by_signature_class": {
       "B7-empty": 16,
@@ -564,8 +564,8 @@
     "packages": 50,
     "slices": 805
   },
-  "paths_scanned": 5137632,
-  "slices_total": 4719782,
+  "paths_scanned": 5137772,
+  "slices_total": 4720041,
   "union": {
     "build_time_packages_default_view": [
       "rimgo"
