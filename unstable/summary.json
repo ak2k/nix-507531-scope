@@ -1,40 +1,40 @@
 {
   "buckets": {
-    "clean": 1207384,
-    "not_real_macho": 672909,
+    "clean": 1218949,
+    "not_real_macho": 677708,
     "other_sig_invalid": 3,
-    "page_hash_mismatch": 184,
-    "unsigned": 143255
+    "page_hash_mismatch": 185,
+    "unsigned": 144313
   },
   "buckets_by_arch": {
     "arm": {
       "not_real_macho": 40,
-      "unsigned": 592
+      "unsigned": 601
     },
     "arm64": {
-      "clean": 1181981,
-      "not_real_macho": 394,
-      "page_hash_mismatch": 184,
-      "unsigned": 104655
+      "clean": 1193366,
+      "not_real_macho": 417,
+      "page_hash_mismatch": 185,
+      "unsigned": 105088
     },
     "arm64e": {
-      "clean": 149,
+      "clean": 159,
       "not_real_macho": 164
     },
     "cpu_0x00000000/0x00000000": {
       "unsigned": 9
     },
     "cpu_0x00000001/0x00000000": {
-      "clean": 7
+      "clean": 8
     },
     "cpu_0x00000002/0x00000000": {
-      "not_real_macho": 7
+      "not_real_macho": 8
     },
     "cpu_0x00000004/0x00000000": {
-      "unsigned": 7
+      "unsigned": 8
     },
     "cpu_0x00000005/0x00000000": {
-      "not_real_macho": 7
+      "not_real_macho": 8
     },
     "cpu_0x00000012/0x00000000": {
       "not_real_macho": 471
@@ -67,26 +67,26 @@
       "clean": 569,
       "not_real_macho": 53,
       "other_sig_invalid": 1,
-      "unsigned": 1510
+      "unsigned": 1525
     },
     "unknown": {
-      "not_real_macho": 670994
+      "not_real_macho": 675745
     },
     "x86_64": {
-      "clean": 24678,
-      "not_real_macho": 488,
+      "clean": 24847,
+      "not_real_macho": 511,
       "other_sig_invalid": 2,
-      "unsigned": 36476
+      "unsigned": 37076
     }
   },
-  "channel_label": "nixpkgs-unstable @ 0239e8531fa8 (2026-12-07)",
+  "channel_label": "nixpkgs-unstable @ 81aaf405385a (2026-12-09)",
   "coverage": {
-    "not_real_macho": 672909,
+    "not_real_macho": 677708,
     "page_size_zero_cds": 0,
     "scanner_errors": 0,
     "sha1_only_cds": 0
   },
-  "generated_at": "2026-12-07 07:18:31 UTC",
+  "generated_at": "2026-12-09 07:32:36 UTC",
   "other_sig_invalid": {
     "packages": 1,
     "slices": 3
@@ -95,13 +95,13 @@
     "by_signature_class": {
       "B7-real": 24,
       "C2": 79,
-      "L": 81
+      "L": 82
     },
     "by_signer": {
       "codesign_signed": 103,
-      "linker_signed": 81
+      "linker_signed": 82
     },
-    "packages": 120,
+    "packages": 121,
     "packages_list": [
       "blockbench-5.2.2",
       "filen-cli-0.0.36",
@@ -148,23 +148,23 @@
       "vscode-extension-kilocode-Kilo-Code-7.7.9",
       "vscode-extension-kilocode-Kilo-Code-7.8.3"
     ],
-    "slices": 184
+    "slices": 185
   },
   "paths_by_status": {
     "fetch_error": 19,
-    "ok": 3086938,
+    "ok": 3111221,
     "parse_error": 45
   },
-  "paths_scanned": 3087002,
+  "paths_scanned": 3111285,
   "slices_by_arch": {
-    "arm": 632,
-    "arm64": 1287214,
-    "arm64e": 313,
+    "arm": 641,
+    "arm64": 1299056,
+    "arm64e": 323,
     "cpu_0x00000000/0x00000000": 9,
-    "cpu_0x00000001/0x00000000": 7,
-    "cpu_0x00000002/0x00000000": 7,
-    "cpu_0x00000004/0x00000000": 7,
-    "cpu_0x00000005/0x00000000": 7,
+    "cpu_0x00000001/0x00000000": 8,
+    "cpu_0x00000002/0x00000000": 8,
+    "cpu_0x00000004/0x00000000": 8,
+    "cpu_0x00000005/0x00000000": 8,
     "cpu_0x00000012/0x00000000": 471,
     "cpu_0x00000012/0x0000000a": 65,
     "cpu_0x00000012/0x00000064": 7,
@@ -174,9 +174,9 @@
     "cpu_0x01000017/0x00000008": 4,
     "cpu_0x01000017/0x0000000d": 4,
     "cpu_0x81000007/0x00000003": 5,
-    "i386": 2133,
-    "unknown": 670994,
-    "x86_64": 61644
+    "i386": 2148,
+    "unknown": 675745,
+    "x86_64": 62436
   },
-  "slices_total": 2023735
+  "slices_total": 2041158
 }

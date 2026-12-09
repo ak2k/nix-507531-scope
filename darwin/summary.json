@@ -1,9 +1,9 @@
 {
   "buckets": {
-    "clean": 851186,
-    "not_real_macho": 53681,
+    "clean": 852015,
+    "not_real_macho": 53684,
     "page_hash_mismatch": 424,
-    "unsigned": 873202
+    "unsigned": 873973
   },
   "buckets_by_arch": {
     "arm": {
@@ -11,10 +11,10 @@
       "unsigned": 42
     },
     "arm64": {
-      "clean": 789813,
-      "not_real_macho": 156,
+      "clean": 790591,
+      "not_real_macho": 158,
       "page_hash_mismatch": 237,
-      "unsigned": 69523
+      "unsigned": 69537
     },
     "arm64e": {
       "clean": 175,
@@ -50,26 +50,26 @@
     "i386": {
       "clean": 793,
       "not_real_macho": 14,
-      "unsigned": 572
+      "unsigned": 575
     },
     "unknown": {
       "not_real_macho": 51970
     },
     "x86_64": {
-      "clean": 60391,
-      "not_real_macho": 379,
+      "clean": 60442,
+      "not_real_macho": 380,
       "page_hash_mismatch": 187,
-      "unsigned": 803051
+      "unsigned": 803805
     }
   },
-  "channel_label": "nixpkgs-26.05-darwin @ 04967369f959 (2026-12-07)",
+  "channel_label": "nixpkgs-26.05-darwin @ bdf5aa134c59 (2026-12-09)",
   "coverage": {
-    "not_real_macho": 53681,
+    "not_real_macho": 53684,
     "page_size_zero_cds": 0,
     "scanner_errors": 0,
     "sha1_only_cds": 0
   },
-  "generated_at": "2026-12-07 07:17:15 UTC",
+  "generated_at": "2026-12-09 07:30:52 UTC",
   "other_sig_invalid": {
     "packages": 0,
     "slices": 0
@@ -113,13 +113,13 @@
   },
   "paths_by_status": {
     "fetch_error": 2,
-    "ok": 1196026,
+    "ok": 1197100,
     "parse_error": 8
   },
-  "paths_scanned": 1196036,
+  "paths_scanned": 1197110,
   "slices_by_arch": {
     "arm": 56,
-    "arm64": 859729,
+    "arm64": 860523,
     "arm64e": 455,
     "cpu_0x00000001/0x00000000": 14,
     "cpu_0x00000002/0x00000000": 14,
@@ -130,9 +130,9 @@
     "cpu_0x00000012/0x00000064": 14,
     "cpu_0x01000012/0x00000000": 112,
     "cpu_0x01000012/0x80000000": 14,
-    "i386": 1379,
+    "i386": 1382,
     "unknown": 51970,
-    "x86_64": 864008
+    "x86_64": 864814
   },
-  "slices_total": 1778493
+  "slices_total": 1780096
 }
