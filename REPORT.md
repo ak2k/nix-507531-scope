@@ -1,6 +1,6 @@
 # NixOS/nixpkgs#507531 darwin Mach-O page-hash scope
 
-Generated: 2026-12-09 08:14:01 UTC
+Generated: 2026-12-10 08:07:49 UTC
 
 Daily scan across three darwin caches of the [NixOS/nixpkgs#507531](https://github.com/NixOS/nixpkgs/issues/507531) page-hash bug. Fix PR: [NixOS/nix#15638](https://github.com/NixOS/nix/pull/15638).
 
@@ -22,8 +22,8 @@ The bug's effect surfaces in three types of failure. Each type's membership and 
 
 | Type| darwin | release | unstable | Union |
 |---|---:|---:|---:|---:|
-| **1. Direct failure** (slices) | 424 | 197 | 185 | 806 |
-| &emsp;↳ distinct packages | 155 | 85 | 121 | 50 |
+| **1. Direct failure** (slices) | 424 | 197 | 186 | 807 |
+| &emsp;↳ distinct packages | 155 | 85 | 122 | 51 |
 | **3. Build-time dependent** (packages, default view) | 1 | 1 | 0 | 1 |
 
 ## Canonical examples
@@ -36,9 +36,9 @@ The bug's effect surfaces in three types of failure. Each type's membership and 
 
 | | darwin | release | unstable |
 |---|---:|---:|---:|
-| Channel label | nixpkgs-26.05-darwin @ bdf5aa134c59 (2026-12-09) | release-26.05 @ a98cb21adce9 (2026-12-09) | nixpkgs-unstable @ 81aaf405385a (2026-12-09) |
-| Paths scanned | 1,197,110 | 857,554 | 3,111,285 |
-| Mach-O slices | 1,780,096 | 921,639 | 2,041,158 |
+| Channel label | nixpkgs-26.05-darwin @ a98cb21adce9 (2026-12-10) | release-26.05 @ 913fe120fd11 (2026-12-10) | nixpkgs-unstable @ 9215894a320d (2026-12-10) |
+| Paths scanned | 1,197,162 | 857,922 | 3,132,649 |
+| Mach-O slices | 1,780,977 | 923,089 | 2,050,659 |
 
 ## Direct-failure slices by signature shape
 
@@ -49,8 +49,8 @@ Classes `linker-signed`, `codesign ad-hoc`, and `ad-hoc with Entitlements + empt
 | linker-signed ad-hoc, no CMS slot | 72 | 61 | 82 | 215 |
 | codesign ad-hoc, empty 8 B CMS wrapper | 313 | 133 | 79 | 525 |
 | ad-hoc with Entitlements + empty CMS wrapper | 16 | 0 | 0 | 16 |
-| Developer-ID-signed (non-empty CMS payload) | 23 | 3 | 24 | 50 |
-| **Total** | **424** | **197** | **185** | **806** |
+| Developer-ID-signed (non-empty CMS payload) | 23 | 3 | 25 | 51 |
+| **Total** | **424** | **197** | **186** | **807** |
 
 ## Affected packages
 
@@ -79,6 +79,7 @@ Flat alphabetical list of every package implicated by any tier, across all lanes
 | `renovate-44.236.2` | direct | unstable | — |
 | `renovate-44.24.3` | direct | unstable | — |
 | `renovate-44.247.1` | direct | unstable | — |
+| `renovate-44.262.1` | direct | unstable | — |
 | `renovate-44.37.1` | direct | unstable | — |
 | `renovate-44.52.0` | direct | unstable | — |
 | `renovate-44.79.2` | direct | darwin, release, unstable | — |
@@ -112,9 +113,9 @@ Flat alphabetical list of every package implicated by any tier, across all lanes
 
 ## Drill-downs
 
-- [darwin channel report](darwin/REPORT.md) — `nixpkgs-26.05-darwin @ bdf5aa134c59 (2026-12-09)`
-- [release channel report](release/REPORT.md) — `release-26.05 @ a98cb21adce9 (2026-12-09)`
-- [unstable channel report](unstable/REPORT.md) — `nixpkgs-unstable @ 81aaf405385a (2026-12-09)`
+- [darwin channel report](darwin/REPORT.md) — `nixpkgs-26.05-darwin @ a98cb21adce9 (2026-12-10)`
+- [release channel report](release/REPORT.md) — `release-26.05 @ 913fe120fd11 (2026-12-10)`
+- [unstable channel report](unstable/REPORT.md) — `nixpkgs-unstable @ 9215894a320d (2026-12-10)`
 - [Scanner source](scripts/scan-darwin-cache.py)
 - [Type 2 analyzer](scripts/compute-load-time-dependents.py)
 - [Type 3 analyzer](scripts/compute-build-time-dependents.py)

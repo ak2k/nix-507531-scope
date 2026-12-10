@@ -1,17 +1,17 @@
-# NixOS/nixpkgs#507531 cache scan — nixpkgs-unstable @ 81aaf405385a (2026-12-09)
+# NixOS/nixpkgs#507531 cache scan — nixpkgs-unstable @ 9215894a320d (2026-12-10)
 
-Generated: 2026-12-09 07:32:36 UTC
+Generated: 2026-12-10 07:29:33 UTC
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| Store paths scanned | 3,111,285 |
-| Mach-O slices parsed | 2,041,158 |
-| Page-hash mismatches (slices) | 185 |
-| Page-hash mismatches (distinct packages) | 121 |
+| Store paths scanned | 3,132,649 |
+| Mach-O slices parsed | 2,050,659 |
+| Page-hash mismatches (slices) | 186 |
+| Page-hash mismatches (distinct packages) | 122 |
 |   of which linker-signed (flags=0x20002) | 82 |
-|   of which codesign-signed (flags=0x2) | 103 |
+|   of which codesign-signed (flags=0x2) | 104 |
 | Other signature-invalid (slices) | 3 |
 | Other signature-invalid (distinct packages) | 1 |
 | Type 2 — binaries linking a failing dylib | 0 |
@@ -22,20 +22,20 @@ Generated: 2026-12-09 07:32:36 UTC
 
 | Arch | Slices scanned | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned | Noise |
 |---|---:|---:|---:|---:|---:|---:|
-| `arm64` | 1,299,056 | 185 | 0 | 1,193,366 | 105,088 | 417 |
-| `arm64e` | 323 | 0 | 0 | 159 | 0 | 164 |
-| `x86_64` | 62,436 | 0 | 2 | 24,847 | 37,076 | 511 |
-| `i386` | 2,148 | 0 | 1 | 569 | 1,525 | 53 |
-| other/legacy (16 arch codes) | 677,195 | 0 | 0 | 8 | 624 | 676,563 |
+| `arm64` | 1,307,675 | 186 | 0 | 1,201,749 | 105,295 | 445 |
+| `arm64e` | 324 | 0 | 0 | 160 | 0 | 164 |
+| `x86_64` | 62,955 | 0 | 2 | 24,901 | 37,513 | 539 |
+| `i386` | 2,159 | 0 | 1 | 574 | 1,528 | 56 |
+| other/legacy (16 arch codes) | 677,546 | 0 | 0 | 8 | 624 | 676,914 |
 
 ## Fat vs thin Mach-O
 
 | Kind | Slices | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned |
 |---|---:|---:|---:|---:|---:|
-| thin | 1,314,544 | 113 | 3 | 1,178,600 | 134,826 |
-| fat | 726,614 | 72 | 0 | 40,349 | 9,487 |
+| thin | 1,323,319 | 114 | 3 | 1,186,868 | 135,332 |
+| fat | 727,340 | 72 | 0 | 40,524 | 9,628 |
 
-Unique fat binary files: 700,614 in 7,779 packages. 8 of those packages contain at least one failing fat slice.
+Unique fat binary files: 701,145 in 7,854 packages. 8 of those packages contain at least one failing fat slice.
 
 ## Failing packages (page-hash mismatch)
 
@@ -97,6 +97,7 @@ Sorted alphabetically by package name.
 | renovate-44.247.1 | 1 | `/nix/store/afibnwg6aya5q83nxmb9hvxiyy2wh4vj-renovate-44.247.1` |
 | renovate-44.247.1 | 1 | `/nix/store/fiswmyv4jhb7qfyzpamplhr1043ibfhm-renovate-44.247.1` |
 | renovate-44.247.1 | 1 | `/nix/store/mb9j4zk9qp7x53bff8357wxklgaxl2nj-renovate-44.247.1` |
+| renovate-44.262.1 | 1 | `/nix/store/maiiq9i5d6p6nmzd7ng94grq47vjj25m-renovate-44.262.1` |
 | renovate-44.37.1 | 1 | `/nix/store/fzrbllw3wdv2c78h26wmhvw13gg43pym-renovate-44.37.1` |
 | renovate-44.37.1 | 1 | `/nix/store/gbyl4z0pasqy2c4lrgghdyx4jayb1cqi-renovate-44.37.1` |
 | renovate-44.37.1 | 1 | `/nix/store/gqfmfrh2clzjgc705ync1c6jvrscgjm0-renovate-44.37.1` |
@@ -177,11 +178,11 @@ Slices where the scanner found a structural signature problem (not a page-hash m
 
 | Category | Count |
 |---|---:|
-| `page_hash_mismatch` | 185 |
+| `page_hash_mismatch` | 186 |
 | `other_sig_invalid` | 3 |
-| `clean` (signed, verified) | 1,218,949 |
-| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 144,313 |
-| `not_real_macho` (Java .class, PPC big-endian, etc.) | 677,708 |
+| `clean` (signed, verified) | 1,227,392 |
+| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 144,960 |
+| `not_real_macho` (Java .class, PPC big-endian, etc.) | 678,118 |
 | `scanner_error` | 0 |
 
 ## Load-time transitive broken binaries
@@ -207,7 +208,7 @@ Default view excludes `propagatedBuildInputs` / `propagatedNativeBuildInputs` ed
 | Packages with failing seeds in declared build/check inputs (default view) | 0 |
 | Total direct-edge rows (default view) | 0 |
 | Total rows including propagated edges | 0 |
-| Distinct failing seeds | 121 |
+| Distinct failing seeds | 122 |
 
 Full detail: [`build-time-dependents.csv`](build-time-dependents.csv) (one row per `(dependent, edge_kind, seed)` tuple; `in_default_view=true` marks default-filter rows).
 
