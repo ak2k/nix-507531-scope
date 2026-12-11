@@ -1,13 +1,13 @@
-# NixOS/nixpkgs#507531 cache scan — release-26.05 @ 913fe120fd11 (2026-12-10)
+# NixOS/nixpkgs#507531 cache scan — release-26.05 @ d80303f81960 (2026-12-11)
 
-Generated: 2026-12-10 07:28:02 UTC
+Generated: 2026-12-11 07:21:00 UTC
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| Store paths scanned | 857,922 |
-| Mach-O slices parsed | 923,089 |
+| Store paths scanned | 858,087 |
+| Mach-O slices parsed | 925,155 |
 | Page-hash mismatches (slices) | 197 |
 | Page-hash mismatches (distinct packages) | 85 |
 |   of which linker-signed (flags=0x20002) | 61 |
@@ -22,20 +22,20 @@ Generated: 2026-12-10 07:28:02 UTC
 
 | Arch | Slices scanned | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned | Noise |
 |---|---:|---:|---:|---:|---:|---:|
-| `arm64` | 869,404 | 197 | 0 | 799,599 | 69,534 | 74 |
+| `arm64` | 871,360 | 197 | 0 | 800,672 | 70,417 | 74 |
 | `arm64e` | 394 | 0 | 0 | 128 | 0 | 266 |
-| `x86_64` | 25,432 | 0 | 0 | 16,407 | 8,734 | 291 |
-| `i386` | 656 | 0 | 0 | 385 | 263 | 8 |
+| `x86_64` | 25,540 | 0 | 0 | 16,441 | 8,808 | 291 |
+| `i386` | 658 | 0 | 0 | 385 | 265 | 8 |
 | other/legacy (11 arch codes) | 27,203 | 0 | 0 | 27 | 55 | 27,121 |
 
 ## Fat vs thin Mach-O
 
 | Kind | Slices | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned |
 |---|---:|---:|---:|---:|---:|
-| thin | 872,497 | 71 | 0 | 795,854 | 76,558 |
-| fat | 50,592 | 126 | 0 | 20,692 | 2,028 |
+| thin | 874,459 | 71 | 0 | 796,881 | 77,493 |
+| fat | 50,696 | 126 | 0 | 20,772 | 2,052 |
 
-Unique fat binary files: 38,512 in 2,370 packages. 14 of those packages contain at least one failing fat slice.
+Unique fat binary files: 38,564 in 2,391 packages. 14 of those packages contain at least one failing fat slice.
 
 ## Failing packages (page-hash mismatch)
 
@@ -135,8 +135,8 @@ Sorted alphabetically by package name.
 |---|---:|
 | `page_hash_mismatch` | 197 |
 | `other_sig_invalid` | 0 |
-| `clean` (signed, verified) | 816,546 |
-| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 78,586 |
+| `clean` (signed, verified) | 817,653 |
+| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 79,545 |
 | `not_real_macho` (Java .class, PPC big-endian, etc.) | 27,760 |
 | `scanner_error` | 0 |
 

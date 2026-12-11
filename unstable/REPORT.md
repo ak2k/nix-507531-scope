@@ -1,13 +1,13 @@
-# NixOS/nixpkgs#507531 cache scan — nixpkgs-unstable @ 9215894a320d (2026-12-10)
+# NixOS/nixpkgs#507531 cache scan — nixpkgs-unstable @ 9215894a320d (2026-12-11)
 
-Generated: 2026-12-10 07:29:33 UTC
+Generated: 2026-12-11 07:22:34 UTC
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
 | Store paths scanned | 3,132,649 |
-| Mach-O slices parsed | 2,050,659 |
+| Mach-O slices parsed | 2,047,644 |
 | Page-hash mismatches (slices) | 186 |
 | Page-hash mismatches (distinct packages) | 122 |
 |   of which linker-signed (flags=0x20002) | 82 |
@@ -22,9 +22,9 @@ Generated: 2026-12-10 07:29:33 UTC
 
 | Arch | Slices scanned | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned | Noise |
 |---|---:|---:|---:|---:|---:|---:|
-| `arm64` | 1,307,675 | 186 | 0 | 1,201,749 | 105,295 | 445 |
-| `arm64e` | 324 | 0 | 0 | 160 | 0 | 164 |
-| `x86_64` | 62,955 | 0 | 2 | 24,901 | 37,513 | 539 |
+| `arm64` | 1,304,666 | 186 | 0 | 1,198,735 | 105,300 | 445 |
+| `arm64e` | 323 | 0 | 0 | 159 | 0 | 164 |
+| `x86_64` | 62,950 | 0 | 2 | 24,898 | 37,511 | 539 |
 | `i386` | 2,159 | 0 | 1 | 574 | 1,528 | 56 |
 | other/legacy (16 arch codes) | 677,546 | 0 | 0 | 8 | 624 | 676,914 |
 
@@ -32,10 +32,10 @@ Generated: 2026-12-10 07:29:33 UTC
 
 | Kind | Slices | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned |
 |---|---:|---:|---:|---:|---:|
-| thin | 1,323,319 | 114 | 3 | 1,186,868 | 135,332 |
-| fat | 727,340 | 72 | 0 | 40,524 | 9,628 |
+| thin | 1,320,315 | 114 | 3 | 1,183,858 | 135,338 |
+| fat | 727,329 | 72 | 0 | 40,516 | 9,625 |
 
-Unique fat binary files: 701,145 in 7,854 packages. 8 of those packages contain at least one failing fat slice.
+Unique fat binary files: 701,140 in 7,852 packages. 8 of those packages contain at least one failing fat slice.
 
 ## Failing packages (page-hash mismatch)
 
@@ -180,8 +180,8 @@ Slices where the scanner found a structural signature problem (not a page-hash m
 |---|---:|
 | `page_hash_mismatch` | 186 |
 | `other_sig_invalid` | 3 |
-| `clean` (signed, verified) | 1,227,392 |
-| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 144,960 |
+| `clean` (signed, verified) | 1,224,374 |
+| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 144,963 |
 | `not_real_macho` (Java .class, PPC big-endian, etc.) | 678,118 |
 | `scanner_error` | 0 |
 
