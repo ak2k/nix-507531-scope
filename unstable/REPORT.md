@@ -1,13 +1,13 @@
-# NixOS/nixpkgs#507531 cache scan — nixpkgs-unstable @ 9215894a320d (2026-12-11)
+# NixOS/nixpkgs#507531 cache scan — nixpkgs-unstable @ aa994752b268 (2026-12-12)
 
-Generated: 2026-12-11 07:22:34 UTC
+Generated: 2026-12-12 07:32:11 UTC
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| Store paths scanned | 3,132,649 |
-| Mach-O slices parsed | 2,047,644 |
+| Store paths scanned | 3,148,976 |
+| Mach-O slices parsed | 2,057,997 |
 | Page-hash mismatches (slices) | 186 |
 | Page-hash mismatches (distinct packages) | 122 |
 |   of which linker-signed (flags=0x20002) | 82 |
@@ -22,20 +22,20 @@ Generated: 2026-12-11 07:22:34 UTC
 
 | Arch | Slices scanned | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned | Noise |
 |---|---:|---:|---:|---:|---:|---:|
-| `arm64` | 1,304,666 | 186 | 0 | 1,198,735 | 105,300 | 445 |
-| `arm64e` | 323 | 0 | 0 | 159 | 0 | 164 |
-| `x86_64` | 62,950 | 0 | 2 | 24,898 | 37,511 | 539 |
+| `arm64` | 1,314,128 | 186 | 0 | 1,207,994 | 105,503 | 445 |
+| `arm64e` | 333 | 0 | 0 | 169 | 0 | 164 |
+| `x86_64` | 63,364 | 0 | 2 | 24,983 | 37,840 | 539 |
 | `i386` | 2,159 | 0 | 1 | 574 | 1,528 | 56 |
-| other/legacy (16 arch codes) | 677,546 | 0 | 0 | 8 | 624 | 676,914 |
+| other/legacy (16 arch codes) | 678,013 | 0 | 0 | 8 | 624 | 677,381 |
 
 ## Fat vs thin Mach-O
 
 | Kind | Slices | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned |
 |---|---:|---:|---:|---:|---:|
-| thin | 1,320,315 | 114 | 3 | 1,183,858 | 135,338 |
-| fat | 727,329 | 72 | 0 | 40,516 | 9,625 |
+| thin | 1,329,861 | 114 | 3 | 1,192,975 | 135,767 |
+| fat | 728,136 | 72 | 0 | 40,753 | 9,728 |
 
-Unique fat binary files: 701,140 in 7,852 packages. 8 of those packages contain at least one failing fat slice.
+Unique fat binary files: 701,772 in 7,914 packages. 8 of those packages contain at least one failing fat slice.
 
 ## Failing packages (page-hash mismatch)
 
@@ -180,9 +180,9 @@ Slices where the scanner found a structural signature problem (not a page-hash m
 |---|---:|
 | `page_hash_mismatch` | 186 |
 | `other_sig_invalid` | 3 |
-| `clean` (signed, verified) | 1,224,374 |
-| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 144,963 |
-| `not_real_macho` (Java .class, PPC big-endian, etc.) | 678,118 |
+| `clean` (signed, verified) | 1,233,728 |
+| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 145,495 |
+| `not_real_macho` (Java .class, PPC big-endian, etc.) | 678,585 |
 | `scanner_error` | 0 |
 
 ## Load-time transitive broken binaries

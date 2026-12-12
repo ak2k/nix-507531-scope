@@ -1,17 +1,17 @@
-# NixOS/nixpkgs#507531 cache scan — nixpkgs-26.05-darwin @ 913fe120fd11 (2026-12-11)
+# NixOS/nixpkgs#507531 cache scan — nixpkgs-26.05-darwin @ 7e1c7e7af07d (2026-12-12)
 
-Generated: 2026-12-11 07:20:29 UTC
+Generated: 2026-12-12 07:30:58 UTC
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| Store paths scanned | 1,197,731 |
-| Mach-O slices parsed | 1,782,586 |
-| Page-hash mismatches (slices) | 425 |
-| Page-hash mismatches (distinct packages) | 156 |
+| Store paths scanned | 1,198,035 |
+| Mach-O slices parsed | 1,786,492 |
+| Page-hash mismatches (slices) | 426 |
+| Page-hash mismatches (distinct packages) | 157 |
 |   of which linker-signed (flags=0x20002) | 72 |
-|   of which codesign-signed (flags=0x2) | 353 |
+|   of which codesign-signed (flags=0x2) | 354 |
 | Other signature-invalid (slices) | 0 |
 | Other signature-invalid (distinct packages) | 0 |
 | Type 2 — binaries linking a failing dylib | 0 |
@@ -22,20 +22,20 @@ Generated: 2026-12-11 07:20:29 UTC
 
 | Arch | Slices scanned | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned | Noise |
 |---|---:|---:|---:|---:|---:|---:|
-| `arm64` | 861,768 | 237 | 0 | 791,236 | 70,137 | 158 |
+| `arm64` | 863,789 | 237 | 0 | 792,371 | 71,023 | 158 |
 | `arm64e` | 455 | 0 | 0 | 175 | 0 | 280 |
-| `x86_64` | 866,055 | 188 | 0 | 60,505 | 804,982 | 380 |
-| `i386` | 1,386 | 0 | 0 | 793 | 579 | 14 |
+| `x86_64` | 867,936 | 189 | 0 | 60,587 | 806,780 | 380 |
+| `i386` | 1,390 | 0 | 0 | 793 | 583 | 14 |
 | other/legacy (11 arch codes) | 52,922 | 0 | 0 | 14 | 56 | 52,852 |
 
 ## Fat vs thin Mach-O
 
 | Kind | Slices | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned |
 |---|---:|---:|---:|---:|---:|
-| thin | 1,682,825 | 119 | 0 | 811,620 | 871,072 |
-| fat | 99,761 | 306 | 0 | 41,103 | 4,682 |
+| thin | 1,686,573 | 120 | 0 | 812,724 | 873,715 |
+| fat | 99,919 | 306 | 0 | 41,216 | 4,727 |
 
-Unique fat binary files: 75,591 in 4,729 packages. 37 of those packages contain at least one failing fat slice.
+Unique fat binary files: 75,670 in 4,765 packages. 37 of those packages contain at least one failing fat slice.
 
 ## Failing packages (page-hash mismatch)
 
@@ -66,6 +66,7 @@ Sorted alphabetically by package name.
 | filen-cli-0.0.36 | 1 | `/nix/store/w8g0rcna42xlvbsn5jlqhsgc7hilqlbv-filen-cli-0.0.36` |
 | gitlab-duo-8.89.0 | 1 | `/nix/store/1kjx4s370xs38x876v7z3dil9df5vi0r-gitlab-duo-8.89.0` |
 | gitlab-duo-8.89.0 | 1 | `/nix/store/1xz10lzh159dca8yz6nl2wv08y0qr9dr-gitlab-duo-8.89.0` |
+| gitlab-duo-8.89.0 | 1 | `/nix/store/3575v234n3r11q8047g6jb1pwa6s1gpb-gitlab-duo-8.89.0` |
 | gitlab-duo-8.89.0 | 1 | `/nix/store/45sv48r91qgzi3fjsgwaa4h8714j769z-gitlab-duo-8.89.0` |
 | gitlab-duo-8.89.0 | 1 | `/nix/store/4ib2g566mvdk2d21099f6bhyqxyghis5-gitlab-duo-8.89.0` |
 | gitlab-duo-8.89.0 | 1 | `/nix/store/60zbrz834i5p0r0z181x0wfy9wg4fnwi-gitlab-duo-8.89.0` |
@@ -204,10 +205,10 @@ Sorted alphabetically by package name.
 
 | Category | Count |
 |---|---:|
-| `page_hash_mismatch` | 425 |
+| `page_hash_mismatch` | 426 |
 | `other_sig_invalid` | 0 |
-| `clean` (signed, verified) | 852,723 |
-| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 875,754 |
+| `clean` (signed, verified) | 853,940 |
+| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 878,442 |
 | `not_real_macho` (Java .class, PPC big-endian, etc.) | 53,684 |
 | `scanner_error` | 0 |
 
@@ -234,7 +235,7 @@ Default view excludes `propagatedBuildInputs` / `propagatedNativeBuildInputs` ed
 | Packages with failing seeds in declared build/check inputs (default view) | 1 |
 | Total direct-edge rows (default view) | 1 |
 | Total rows including propagated edges | 1 |
-| Distinct failing seeds | 156 |
+| Distinct failing seeds | 157 |
 
 Edges by kind (default view only):
 

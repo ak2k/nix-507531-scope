@@ -1,16 +1,16 @@
-# NixOS/nixpkgs#507531 cache scan — release-26.05 @ d80303f81960 (2026-12-11)
+# NixOS/nixpkgs#507531 cache scan — release-26.05 @ 7e1c7e7af07d (2026-12-12)
 
-Generated: 2026-12-11 07:21:00 UTC
+Generated: 2026-12-12 07:31:07 UTC
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| Store paths scanned | 858,087 |
-| Mach-O slices parsed | 925,155 |
-| Page-hash mismatches (slices) | 197 |
-| Page-hash mismatches (distinct packages) | 85 |
-|   of which linker-signed (flags=0x20002) | 61 |
+| Store paths scanned | 858,104 |
+| Mach-O slices parsed | 925,823 |
+| Page-hash mismatches (slices) | 201 |
+| Page-hash mismatches (distinct packages) | 89 |
+|   of which linker-signed (flags=0x20002) | 65 |
 |   of which codesign-signed (flags=0x2) | 136 |
 | Other signature-invalid (slices) | 0 |
 | Other signature-invalid (distinct packages) | 0 |
@@ -22,20 +22,20 @@ Generated: 2026-12-11 07:21:00 UTC
 
 | Arch | Slices scanned | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned | Noise |
 |---|---:|---:|---:|---:|---:|---:|
-| `arm64` | 871,360 | 197 | 0 | 800,672 | 70,417 | 74 |
+| `arm64` | 871,639 | 201 | 0 | 801,107 | 70,257 | 74 |
 | `arm64e` | 394 | 0 | 0 | 128 | 0 | 266 |
-| `x86_64` | 25,540 | 0 | 0 | 16,441 | 8,808 | 291 |
-| `i386` | 658 | 0 | 0 | 385 | 265 | 8 |
-| other/legacy (11 arch codes) | 27,203 | 0 | 0 | 27 | 55 | 27,121 |
+| `x86_64` | 25,738 | 0 | 0 | 16,604 | 8,843 | 291 |
+| `i386` | 657 | 0 | 0 | 385 | 264 | 8 |
+| other/legacy (11 arch codes) | 27,395 | 0 | 0 | 28 | 56 | 27,311 |
 
 ## Fat vs thin Mach-O
 
 | Kind | Slices | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned |
 |---|---:|---:|---:|---:|---:|
-| thin | 874,459 | 71 | 0 | 796,881 | 77,493 |
-| fat | 50,696 | 126 | 0 | 20,772 | 2,052 |
+| thin | 875,097 | 75 | 0 | 797,652 | 77,356 |
+| fat | 50,726 | 126 | 0 | 20,600 | 2,064 |
 
-Unique fat binary files: 38,564 in 2,391 packages. 14 of those packages contain at least one failing fat slice.
+Unique fat binary files: 38,671 in 2,392 packages. 14 of those packages contain at least one failing fat slice.
 
 ## Failing packages (page-hash mismatch)
 
@@ -48,6 +48,7 @@ Sorted alphabetically by package name.
 | filen-cli-0.0.36 | 1 | `/nix/store/n830q9qdkqd8wb50r5i5gc6vhfi35447-filen-cli-0.0.36` |
 | filen-cli-0.0.36 | 1 | `/nix/store/ry4whmv7rirq6h23b1xfzfrr6k73n1sq-filen-cli-0.0.36` |
 | filen-cli-0.0.36 | 1 | `/nix/store/vrfabd48b3h6wi2dw16k21jzrqvr124a-filen-cli-0.0.36` |
+| gitlab-duo-8.89.0 | 1 | `/nix/store/1xz10lzh159dca8yz6nl2wv08y0qr9dr-gitlab-duo-8.89.0` |
 | gitlab-duo-8.89.0 | 1 | `/nix/store/45sv48r91qgzi3fjsgwaa4h8714j769z-gitlab-duo-8.89.0` |
 | gitlab-duo-8.89.0 | 1 | `/nix/store/60zbrz834i5p0r0z181x0wfy9wg4fnwi-gitlab-duo-8.89.0` |
 | gitlab-duo-8.89.0 | 1 | `/nix/store/azjiwirm2dx909cpdrpi9q2dh0nmc7c5-gitlab-duo-8.89.0` |
@@ -59,6 +60,7 @@ Sorted alphabetically by package name.
 | httptoolkit-1.27.1 | 1 | `/nix/store/0mig56495glb099xx1yzlmbw454xhmlq-httptoolkit-1.27.1` |
 | httptoolkit-1.27.1 | 1 | `/nix/store/23zjab0n5m33qfd1rqd99pfb0vngzm3z-httptoolkit-1.27.1` |
 | httptoolkit-1.27.1 | 1 | `/nix/store/7a9zzfr8by69f107vnmikflygk7xcgpn-httptoolkit-1.27.1` |
+| httptoolkit-1.27.1 | 1 | `/nix/store/7cpj7wxqifv1g170m367wrys17n8h0kj-httptoolkit-1.27.1` |
 | httptoolkit-1.27.1 | 1 | `/nix/store/9wp1shrsad0aws4g7619q3h5ld0cp9n3-httptoolkit-1.27.1` |
 | httptoolkit-1.27.1 | 1 | `/nix/store/bl45i4hnmy4xg7vcg9y4lf1gnqsi2cmw-httptoolkit-1.27.1` |
 | httptoolkit-1.27.1 | 1 | `/nix/store/gjg0127c5nl8prsq36g504hfnqzyp3av-httptoolkit-1.27.1` |
@@ -88,6 +90,7 @@ Sorted alphabetically by package name.
 | shogihome-1.29.1 | 1 | `/nix/store/f8s3j2a5h169y0wnv2lfr7wffhnkdy5h-shogihome-1.29.1` |
 | shogihome-1.29.1 | 1 | `/nix/store/mccds0sai2mhpf9h2myzid1hwx87g03j-shogihome-1.29.1` |
 | shogihome-1.29.1 | 1 | `/nix/store/q9cbh3hcdgmz5dnfy58gnlp6rjjmpirb-shogihome-1.29.1` |
+| shogihome-1.29.1 | 1 | `/nix/store/yzm9xhns7w7av03avd71hcwb3wjznv4b-shogihome-1.29.1` |
 | shogihome-1.30.0 | 1 | `/nix/store/hd7avxwqi3dabw5wl4lsza0l17pkhjfz-shogihome-1.30.0` |
 | swift-5.10.1 | 11 | `/nix/store/5caplwxxb1qnjscim7cks1isnyklwaf5-swift-5.10.1` |
 | swift-5.10.1 | 11 | `/nix/store/8v1fhhdski5w1bd3fdyfpcrl3sxzrkjj-swift-5.10.1` |
@@ -111,9 +114,10 @@ Sorted alphabetically by package name.
 | tailwindcss_4-4.3.1 | 1 | `/nix/store/zng32ingb4dldqaf1c36f0zqlcz17jzx-tailwindcss_4-4.3.1` |
 | teams-for-linux-2.11.1 | 1 | `/nix/store/gls3gcn5fia3l0157pkd0lvp3dbl3amm-teams-for-linux-2.11.1` |
 | teams-for-linux-2.11.1 | 1 | `/nix/store/l2738npx9g9wsb587qqkyaxgdal928k6-teams-for-linux-2.11.1` |
+| teams-for-linux-2.17.1 | 1 | `/nix/store/4wqycxqf6r2mgjdx4p0arzax6s02sxfl-teams-for-linux-2.17.1` |
+| teams-for-linux-2.17.1 | 1 | `/nix/store/jsb4s59mrx7kx6w5y8jpmdll72msz303-teams-for-linux-2.17.1` |
 | teams-for-linux-2.22.0 | 1 | `/nix/store/1cga4x9wn0d0p8dq5d5zhyh50x4wz2hy-teams-for-linux-2.22.0` |
 | teams-for-linux-2.22.0 | 1 | `/nix/store/4jzqm158wh2dd2abcsckkw48hf1n5x3c-teams-for-linux-2.22.0` |
-| teams-for-linux-2.23.0 | 1 | `/nix/store/ffv518y5nq73qpjic4wxskp78zp00dnl-teams-for-linux-2.23.0` |
 | teams-for-linux-2.23.0 | 1 | `/nix/store/g51mdmhzazp10dp309f2accbwxh7w5fk-teams-for-linux-2.23.0` |
 | teams-for-linux-2.25.0 | 1 | `/nix/store/1qv1yz8wl3dqs8rh1r0c5nzy6ivrhghb-teams-for-linux-2.25.0` |
 | teams-for-linux-2.25.0 | 1 | `/nix/store/4kwfkpfkvbaxmxsha6nal27r8723fx6p-teams-for-linux-2.25.0` |
@@ -133,11 +137,11 @@ Sorted alphabetically by package name.
 
 | Category | Count |
 |---|---:|
-| `page_hash_mismatch` | 197 |
+| `page_hash_mismatch` | 201 |
 | `other_sig_invalid` | 0 |
-| `clean` (signed, verified) | 817,653 |
-| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 79,545 |
-| `not_real_macho` (Java .class, PPC big-endian, etc.) | 27,760 |
+| `clean` (signed, verified) | 818,252 |
+| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 79,420 |
+| `not_real_macho` (Java .class, PPC big-endian, etc.) | 27,950 |
 | `scanner_error` | 0 |
 
 ## Load-time transitive broken binaries
@@ -163,7 +167,7 @@ Default view excludes `propagatedBuildInputs` / `propagatedNativeBuildInputs` ed
 | Packages with failing seeds in declared build/check inputs (default view) | 1 |
 | Total direct-edge rows (default view) | 1 |
 | Total rows including propagated edges | 1 |
-| Distinct failing seeds | 85 |
+| Distinct failing seeds | 89 |
 
 Edges by kind (default view only):
 
