@@ -1,13 +1,13 @@
-# NixOS/nixpkgs#507531 cache scan — nixpkgs-unstable @ aa994752b268 (2026-12-12)
+# NixOS/nixpkgs#507531 cache scan — nixpkgs-unstable @ 5845f98838c9 (2026-12-13)
 
-Generated: 2026-12-12 07:32:11 UTC
+Generated: 2026-12-13 07:27:18 UTC
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| Store paths scanned | 3,148,976 |
-| Mach-O slices parsed | 2,057,997 |
+| Store paths scanned | 3,166,763 |
+| Mach-O slices parsed | 2,105,806 |
 | Page-hash mismatches (slices) | 186 |
 | Page-hash mismatches (distinct packages) | 122 |
 |   of which linker-signed (flags=0x20002) | 82 |
@@ -22,20 +22,20 @@ Generated: 2026-12-12 07:32:11 UTC
 
 | Arch | Slices scanned | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned | Noise |
 |---|---:|---:|---:|---:|---:|---:|
-| `arm64` | 1,314,128 | 186 | 0 | 1,207,994 | 105,503 | 445 |
-| `arm64e` | 333 | 0 | 0 | 169 | 0 | 164 |
-| `x86_64` | 63,364 | 0 | 2 | 24,983 | 37,840 | 539 |
-| `i386` | 2,159 | 0 | 1 | 574 | 1,528 | 56 |
-| other/legacy (16 arch codes) | 678,013 | 0 | 0 | 8 | 624 | 677,381 |
+| `arm64` | 1,315,090 | 186 | 0 | 1,208,547 | 105,912 | 445 |
+| `arm64e` | 332 | 0 | 0 | 168 | 0 | 164 |
+| `x86_64` | 63,701 | 0 | 2 | 25,012 | 38,148 | 539 |
+| `i386` | 2,163 | 0 | 1 | 574 | 1,532 | 56 |
+| other/legacy (16 arch codes) | 724,520 | 0 | 0 | 8 | 624 | 723,888 |
 
 ## Fat vs thin Mach-O
 
 | Kind | Slices | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned |
 |---|---:|---:|---:|---:|---:|
-| thin | 1,329,861 | 114 | 3 | 1,192,975 | 135,767 |
-| fat | 728,136 | 72 | 0 | 40,753 | 9,728 |
+| thin | 1,331,001 | 114 | 3 | 1,193,463 | 136,419 |
+| fat | 774,805 | 72 | 0 | 40,846 | 9,797 |
 
-Unique fat binary files: 701,772 in 7,914 packages. 8 of those packages contain at least one failing fat slice.
+Unique fat binary files: 748,362 in 7,968 packages. 8 of those packages contain at least one failing fat slice.
 
 ## Failing packages (page-hash mismatch)
 
@@ -180,9 +180,9 @@ Slices where the scanner found a structural signature problem (not a page-hash m
 |---|---:|
 | `page_hash_mismatch` | 186 |
 | `other_sig_invalid` | 3 |
-| `clean` (signed, verified) | 1,233,728 |
-| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 145,495 |
-| `not_real_macho` (Java .class, PPC big-endian, etc.) | 678,585 |
+| `clean` (signed, verified) | 1,234,309 |
+| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 146,216 |
+| `not_real_macho` (Java .class, PPC big-endian, etc.) | 725,092 |
 | `scanner_error` | 0 |
 
 ## Load-time transitive broken binaries
