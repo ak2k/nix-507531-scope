@@ -1,13 +1,13 @@
-# NixOS/nixpkgs#507531 cache scan — release-26.05 @ f762712ad3c5 (2026-12-14)
+# NixOS/nixpkgs#507531 cache scan — release-26.05 @ 00db93a0ac1d (2026-12-15)
 
-Generated: 2026-12-14 07:29:17 UTC
+Generated: 2026-12-15 07:15:34 UTC
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| Store paths scanned | 858,270 |
-| Mach-O slices parsed | 925,282 |
+| Store paths scanned | 858,287 |
+| Mach-O slices parsed | 925,328 |
 | Page-hash mismatches (slices) | 197 |
 | Page-hash mismatches (distinct packages) | 85 |
 |   of which linker-signed (flags=0x20002) | 61 |
@@ -22,9 +22,9 @@ Generated: 2026-12-14 07:29:17 UTC
 
 | Arch | Slices scanned | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned | Noise |
 |---|---:|---:|---:|---:|---:|---:|
-| `arm64` | 871,476 | 197 | 0 | 800,788 | 70,417 | 74 |
+| `arm64` | 871,521 | 197 | 0 | 800,833 | 70,417 | 74 |
 | `arm64e` | 394 | 0 | 0 | 128 | 0 | 266 |
-| `x86_64` | 25,551 | 0 | 0 | 16,441 | 8,819 | 291 |
+| `x86_64` | 25,552 | 0 | 0 | 16,441 | 8,820 | 291 |
 | `i386` | 658 | 0 | 0 | 385 | 265 | 8 |
 | other/legacy (11 arch codes) | 27,203 | 0 | 0 | 27 | 55 | 27,121 |
 
@@ -32,7 +32,7 @@ Generated: 2026-12-14 07:29:17 UTC
 
 | Kind | Slices | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned |
 |---|---:|---:|---:|---:|---:|
-| thin | 874,576 | 71 | 0 | 796,992 | 77,499 |
+| thin | 874,622 | 71 | 0 | 797,037 | 77,500 |
 | fat | 50,706 | 126 | 0 | 20,777 | 2,057 |
 
 Unique fat binary files: 38,569 in 2,393 packages. 14 of those packages contain at least one failing fat slice.
@@ -135,8 +135,8 @@ Sorted alphabetically by package name.
 |---|---:|
 | `page_hash_mismatch` | 197 |
 | `other_sig_invalid` | 0 |
-| `clean` (signed, verified) | 817,769 |
-| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 79,556 |
+| `clean` (signed, verified) | 817,814 |
+| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 79,557 |
 | `not_real_macho` (Java .class, PPC big-endian, etc.) | 27,760 |
 | `scanner_error` | 0 |
 
