@@ -1,13 +1,13 @@
-# NixOS/nixpkgs#507531 cache scan — nixpkgs-26.05-darwin @ c45db5f8ede4 (2026-12-15)
+# NixOS/nixpkgs#507531 cache scan — nixpkgs-26.05-darwin @ ec62a4a1d82c (2026-12-17)
 
-Generated: 2026-12-15 07:15:05 UTC
+Generated: 2026-12-17 07:40:16 UTC
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| Store paths scanned | 1,198,115 |
-| Mach-O slices parsed | 1,786,553 |
+| Store paths scanned | 1,198,321 |
+| Mach-O slices parsed | 1,786,723 |
 | Page-hash mismatches (slices) | 426 |
 | Page-hash mismatches (distinct packages) | 157 |
 |   of which linker-signed (flags=0x20002) | 72 |
@@ -22,9 +22,9 @@ Generated: 2026-12-15 07:15:05 UTC
 
 | Arch | Slices scanned | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned | Noise |
 |---|---:|---:|---:|---:|---:|---:|
-| `arm64` | 863,824 | 237 | 0 | 792,406 | 71,023 | 158 |
+| `arm64` | 863,909 | 237 | 0 | 792,491 | 71,023 | 158 |
 | `arm64e` | 455 | 0 | 0 | 175 | 0 | 280 |
-| `x86_64` | 867,962 | 189 | 0 | 60,587 | 806,806 | 380 |
+| `x86_64` | 868,047 | 189 | 0 | 60,587 | 806,891 | 380 |
 | `i386` | 1,390 | 0 | 0 | 793 | 583 | 14 |
 | other/legacy (11 arch codes) | 52,922 | 0 | 0 | 14 | 56 | 52,852 |
 
@@ -32,7 +32,7 @@ Generated: 2026-12-15 07:15:05 UTC
 
 | Kind | Slices | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned |
 |---|---:|---:|---:|---:|---:|
-| thin | 1,686,630 | 120 | 0 | 812,757 | 873,739 |
+| thin | 1,686,800 | 120 | 0 | 812,842 | 873,824 |
 | fat | 99,923 | 306 | 0 | 41,218 | 4,729 |
 
 Unique fat binary files: 75,672 in 4,766 packages. 37 of those packages contain at least one failing fat slice.
@@ -207,8 +207,8 @@ Sorted alphabetically by package name.
 |---|---:|
 | `page_hash_mismatch` | 426 |
 | `other_sig_invalid` | 0 |
-| `clean` (signed, verified) | 853,975 |
-| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 878,468 |
+| `clean` (signed, verified) | 854,060 |
+| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 878,553 |
 | `not_real_macho` (Java .class, PPC big-endian, etc.) | 53,684 |
 | `scanner_error` | 0 |
 
