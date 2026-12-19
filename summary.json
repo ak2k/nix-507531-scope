@@ -2,10 +2,10 @@
   "channels": {
     "darwin": {
       "buckets": {
-        "clean": 854060,
-        "not_real_macho": 53684,
+        "clean": 855086,
+        "not_real_macho": 54328,
         "page_hash_mismatch": 426,
-        "unsigned": 878553
+        "unsigned": 879494
       },
       "buckets_by_arch": {
         "arm": {
@@ -13,10 +13,10 @@
           "unsigned": 42
         },
         "arm64": {
-          "clean": 792491,
+          "clean": 793498,
           "not_real_macho": 158,
           "page_hash_mismatch": 237,
-          "unsigned": 71023
+          "unsigned": 71039
         },
         "arm64e": {
           "clean": 175,
@@ -55,13 +55,13 @@
           "unsigned": 583
         },
         "unknown": {
-          "not_real_macho": 51970
+          "not_real_macho": 52614
         },
         "x86_64": {
-          "clean": 60587,
+          "clean": 60606,
           "not_real_macho": 380,
           "page_hash_mismatch": 189,
-          "unsigned": 806891
+          "unsigned": 807816
         }
       },
       "build_time_dependents": {
@@ -90,14 +90,14 @@
         "rows_in_default_view": 1,
         "total_rows": 1
       },
-      "channel_label": "nixpkgs-26.05-darwin @ ec62a4a1d82c (2026-12-17)",
+      "channel_label": "nixpkgs-26.05-darwin @ ef82429495c6 (2026-12-19)",
       "coverage": {
-        "not_real_macho": 53684,
+        "not_real_macho": 54328,
         "page_size_zero_cds": 0,
         "scanner_errors": 0,
         "sha1_only_cds": 0
       },
-      "generated_at": "2026-12-17 07:40:16 UTC",
+      "generated_at": "2026-12-19 07:17:01 UTC",
       "load_time_transitive": {
         "by_seed_package": {},
         "dependent_packages": [],
@@ -149,14 +149,14 @@
         "slices": 426
       },
       "paths_by_status": {
-        "fetch_error": 2,
-        "ok": 1198311,
-        "parse_error": 8
+        "fetch_error": 4,
+        "ok": 1200039,
+        "parse_error": 10
       },
-      "paths_scanned": 1198321,
+      "paths_scanned": 1200053,
       "slices_by_arch": {
         "arm": 56,
-        "arm64": 863909,
+        "arm64": 864932,
         "arm64e": 455,
         "cpu_0x00000001/0x00000000": 14,
         "cpu_0x00000002/0x00000000": 14,
@@ -168,73 +168,73 @@
         "cpu_0x01000012/0x00000000": 112,
         "cpu_0x01000012/0x80000000": 14,
         "i386": 1390,
-        "unknown": 51970,
-        "x86_64": 868047
+        "unknown": 52614,
+        "x86_64": 868991
       },
-      "slices_total": 1786723
+      "slices_total": 1789334
     },
     "release": {
       "buckets": {
-        "clean": 817891,
-        "not_real_macho": 27760,
-        "page_hash_mismatch": 197,
-        "unsigned": 79557
+        "clean": 813395,
+        "not_real_macho": 28014,
+        "page_hash_mismatch": 198,
+        "unsigned": 81175
       },
       "buckets_by_arch": {
         "arm": {
           "clean": 21,
-          "not_real_macho": 8,
+          "not_real_macho": 7,
           "unsigned": 49
         },
         "arm64": {
-          "clean": 800910,
-          "not_real_macho": 74,
-          "page_hash_mismatch": 197,
-          "unsigned": 70417
+          "clean": 796726,
+          "not_real_macho": 73,
+          "page_hash_mismatch": 198,
+          "unsigned": 72096
         },
         "arm64e": {
-          "clean": 128,
+          "clean": 134,
           "not_real_macho": 266
         },
         "cpu_0x00000001/0x00000000": {
-          "clean": 6
+          "clean": 5
         },
         "cpu_0x00000002/0x00000000": {
-          "not_real_macho": 6
+          "not_real_macho": 5
         },
         "cpu_0x00000004/0x00000000": {
-          "unsigned": 6
+          "unsigned": 5
         },
         "cpu_0x00000005/0x00000000": {
-          "not_real_macho": 6
+          "not_real_macho": 5
         },
         "cpu_0x00000012/0x00000000": {
-          "not_real_macho": 299
+          "not_real_macho": 238
         },
         "cpu_0x00000012/0x0000000a": {
-          "not_real_macho": 42
+          "not_real_macho": 40
         },
         "cpu_0x00000012/0x00000064": {
-          "not_real_macho": 7
+          "not_real_macho": 5
         },
         "cpu_0x01000012/0x00000000": {
-          "not_real_macho": 47
+          "not_real_macho": 52
         },
         "cpu_0x01000012/0x80000000": {
           "not_real_macho": 7
         },
         "i386": {
-          "clean": 385,
-          "not_real_macho": 8,
-          "unsigned": 265
+          "clean": 317,
+          "not_real_macho": 7,
+          "unsigned": 273
         },
         "unknown": {
-          "not_real_macho": 26699
+          "not_real_macho": 27018
         },
         "x86_64": {
-          "clean": 16441,
+          "clean": 16192,
           "not_real_macho": 291,
-          "unsigned": 8820
+          "unsigned": 8752
         }
       },
       "build_time_dependents": {
@@ -253,7 +253,7 @@
           ]
         },
         "distinct_dependent_attrs_default_view": 1,
-        "distinct_seeds": 85,
+        "distinct_seeds": 86,
         "edge_filter_default": [
           "buildInputs",
           "checkInputs",
@@ -263,14 +263,14 @@
         "rows_in_default_view": 1,
         "total_rows": 1
       },
-      "channel_label": "release-26.05 @ 764b790de1ca (2026-12-17)",
+      "channel_label": "release-26.05 @ ef82429495c6 (2026-12-19)",
       "coverage": {
-        "not_real_macho": 27760,
+        "not_real_macho": 28014,
         "page_size_zero_cds": 0,
         "scanner_errors": 0,
         "sha1_only_cds": 0
       },
-      "generated_at": "2026-12-17 07:40:17 UTC",
+      "generated_at": "2026-12-19 07:17:44 UTC",
       "load_time_transitive": {
         "by_seed_package": {},
         "dependent_packages": [],
@@ -286,15 +286,15 @@
       },
       "page_hash_mismatch": {
         "by_signature_class": {
-          "B7-real": 3,
+          "B7-real": 4,
           "C2": 133,
           "L": 61
         },
         "by_signer": {
-          "codesign_signed": 136,
+          "codesign_signed": 137,
           "linker_signed": 61
         },
-        "packages": 85,
+        "packages": 86,
         "packages_list": [
           "filen-cli-0.0.36",
           "gitlab-duo-8.89.0",
@@ -310,47 +310,47 @@
           "swift-5.10.1-lib",
           "tailwindcss_4-4.3.1",
           "teams-for-linux-2.11.1",
+          "teams-for-linux-2.17.1",
           "teams-for-linux-2.22.0",
           "teams-for-linux-2.23.0",
           "teams-for-linux-2.25.0",
           "teams-for-linux-2.29.0",
           "vscode-extension-kilocode-Kilo-Code-7.2.20"
         ],
-        "slices": 197
+        "slices": 198
       },
       "paths_by_status": {
-        "fetch_error": 2,
-        "no_narinfo": 219588,
-        "ok": 638878,
-        "parse_error": 6
+        "no_narinfo": 219807,
+        "ok": 639548,
+        "parse_error": 1
       },
-      "paths_scanned": 858474,
+      "paths_scanned": 859356,
       "slices_by_arch": {
-        "arm": 78,
-        "arm64": 871598,
-        "arm64e": 394,
-        "cpu_0x00000001/0x00000000": 6,
-        "cpu_0x00000002/0x00000000": 6,
-        "cpu_0x00000004/0x00000000": 6,
-        "cpu_0x00000005/0x00000000": 6,
-        "cpu_0x00000012/0x00000000": 299,
-        "cpu_0x00000012/0x0000000a": 42,
-        "cpu_0x00000012/0x00000064": 7,
-        "cpu_0x01000012/0x00000000": 47,
+        "arm": 77,
+        "arm64": 869093,
+        "arm64e": 400,
+        "cpu_0x00000001/0x00000000": 5,
+        "cpu_0x00000002/0x00000000": 5,
+        "cpu_0x00000004/0x00000000": 5,
+        "cpu_0x00000005/0x00000000": 5,
+        "cpu_0x00000012/0x00000000": 238,
+        "cpu_0x00000012/0x0000000a": 40,
+        "cpu_0x00000012/0x00000064": 5,
+        "cpu_0x01000012/0x00000000": 52,
         "cpu_0x01000012/0x80000000": 7,
-        "i386": 658,
-        "unknown": 26699,
-        "x86_64": 25552
+        "i386": 597,
+        "unknown": 27018,
+        "x86_64": 25235
       },
-      "slices_total": 925405
+      "slices_total": 922782
     },
     "unstable": {
       "buckets": {
-        "clean": 1350609,
-        "not_real_macho": 789061,
+        "clean": 1359532,
+        "not_real_macho": 822799,
         "other_sig_invalid": 3,
-        "page_hash_mismatch": 191,
-        "unsigned": 162167
+        "page_hash_mismatch": 192,
+        "unsigned": 163682
       },
       "buckets_by_arch": {
         "arm": {
@@ -358,13 +358,13 @@
           "unsigned": 666
         },
         "arm64": {
-          "clean": 1322494,
-          "not_real_macho": 487,
-          "page_hash_mismatch": 191,
-          "unsigned": 118796
+          "clean": 1331308,
+          "not_real_macho": 491,
+          "page_hash_mismatch": 192,
+          "unsigned": 119898
         },
         "arm64e": {
-          "clean": 202,
+          "clean": 203,
           "not_real_macho": 190
         },
         "cpu_0x00000000/0x00000000": {
@@ -410,19 +410,19 @@
           "unsigned": 5
         },
         "i386": {
-          "clean": 650,
+          "clean": 651,
           "not_real_macho": 59,
           "other_sig_invalid": 1,
-          "unsigned": 1671
+          "unsigned": 1676
         },
         "unknown": {
-          "not_real_macho": 786802
+          "not_real_macho": 820532
         },
         "x86_64": {
-          "clean": 27254,
-          "not_real_macho": 600,
+          "clean": 27361,
+          "not_real_macho": 604,
           "other_sig_invalid": 2,
-          "unsigned": 41010
+          "unsigned": 41418
         }
       },
       "build_time_dependents": {
@@ -431,7 +431,7 @@
         "dependent_attrs_default_view": [],
         "dependents_by_pkg_default_view": {},
         "distinct_dependent_attrs_default_view": 0,
-        "distinct_seeds": 127,
+        "distinct_seeds": 128,
         "edge_filter_default": [
           "buildInputs",
           "checkInputs",
@@ -441,21 +441,21 @@
         "rows_in_default_view": 0,
         "total_rows": 0
       },
-      "channel_label": "nixpkgs-unstable @ 082643466abd (2026-12-17)",
+      "channel_label": "nixpkgs-unstable @ 1e69be93f906 (2026-12-19)",
       "coverage": {
-        "not_real_macho": 789061,
+        "not_real_macho": 822799,
         "page_size_zero_cds": 0,
         "scanner_errors": 0,
         "sha1_only_cds": 0
       },
-      "generated_at": "2026-12-17 07:41:15 UTC",
+      "generated_at": "2026-12-19 07:18:55 UTC",
       "load_time_transitive": {
         "by_seed_package": {},
         "dependent_packages": [],
         "dependents_by_package": {},
         "distinct_binaries": 0,
         "distinct_dependent_packages": 0,
-        "distinct_seed_dylibs": 80,
+        "distinct_seed_dylibs": 81,
         "total_rows": 0
       },
       "other_sig_invalid": {
@@ -465,14 +465,14 @@
       "page_hash_mismatch": {
         "by_signature_class": {
           "B7-real": 26,
-          "C2": 80,
+          "C2": 81,
           "L": 85
         },
         "by_signer": {
-          "codesign_signed": 106,
+          "codesign_signed": 107,
           "linker_signed": 85
         },
-        "packages": 127,
+        "packages": 128,
         "packages_list": [
           "blockbench-5.2.2",
           "filen-cli-0.0.36",
@@ -521,18 +521,18 @@
           "vscode-extension-kilocode-Kilo-Code-7.7.9",
           "vscode-extension-kilocode-Kilo-Code-7.8.3"
         ],
-        "slices": 191
+        "slices": 192
       },
       "paths_by_status": {
-        "fetch_error": 19,
-        "ok": 3502308,
-        "parse_error": 53
+        "fetch_error": 65,
+        "ok": 3515900,
+        "parse_error": 44
       },
-      "paths_scanned": 3502380,
+      "paths_scanned": 3516009,
       "slices_by_arch": {
         "arm": 712,
-        "arm64": 1441968,
-        "arm64e": 392,
+        "arm64": 1451889,
+        "arm64e": 393,
         "cpu_0x00000000/0x00000000": 9,
         "cpu_0x00000001/0x00000000": 9,
         "cpu_0x00000002/0x00000000": 9,
@@ -547,27 +547,27 @@
         "cpu_0x01000017/0x00000008": 5,
         "cpu_0x01000017/0x0000000d": 5,
         "cpu_0x81000007/0x00000003": 5,
-        "i386": 2381,
-        "unknown": 786802,
-        "x86_64": 68866
+        "i386": 2387,
+        "unknown": 820532,
+        "x86_64": 69385
       },
-      "slices_total": 2302031
+      "slices_total": 2346208
     }
   },
-  "generated_at": "2026-12-17 08:29:42 UTC",
+  "generated_at": "2026-12-19 08:15:30 UTC",
   "page_hash_mismatch": {
     "by_signature_class": {
       "B7-empty": 18,
-      "B7-real": 52,
-      "C2": 526,
+      "B7-real": 53,
+      "C2": 527,
       "L": 218,
       "unknown": 0
     },
     "packages": 52,
-    "slices": 814
+    "slices": 816
   },
-  "paths_scanned": 5559175,
-  "slices_total": 5014159,
+  "paths_scanned": 5575418,
+  "slices_total": 5058324,
   "union": {
     "build_time_packages_default_view": [
       "rimgo"

@@ -1,90 +1,90 @@
 {
   "buckets": {
-    "clean": 817891,
-    "not_real_macho": 27760,
-    "page_hash_mismatch": 197,
-    "unsigned": 79557
+    "clean": 813395,
+    "not_real_macho": 28014,
+    "page_hash_mismatch": 198,
+    "unsigned": 81175
   },
   "buckets_by_arch": {
     "arm": {
       "clean": 21,
-      "not_real_macho": 8,
+      "not_real_macho": 7,
       "unsigned": 49
     },
     "arm64": {
-      "clean": 800910,
-      "not_real_macho": 74,
-      "page_hash_mismatch": 197,
-      "unsigned": 70417
+      "clean": 796726,
+      "not_real_macho": 73,
+      "page_hash_mismatch": 198,
+      "unsigned": 72096
     },
     "arm64e": {
-      "clean": 128,
+      "clean": 134,
       "not_real_macho": 266
     },
     "cpu_0x00000001/0x00000000": {
-      "clean": 6
+      "clean": 5
     },
     "cpu_0x00000002/0x00000000": {
-      "not_real_macho": 6
+      "not_real_macho": 5
     },
     "cpu_0x00000004/0x00000000": {
-      "unsigned": 6
+      "unsigned": 5
     },
     "cpu_0x00000005/0x00000000": {
-      "not_real_macho": 6
+      "not_real_macho": 5
     },
     "cpu_0x00000012/0x00000000": {
-      "not_real_macho": 299
+      "not_real_macho": 238
     },
     "cpu_0x00000012/0x0000000a": {
-      "not_real_macho": 42
+      "not_real_macho": 40
     },
     "cpu_0x00000012/0x00000064": {
-      "not_real_macho": 7
+      "not_real_macho": 5
     },
     "cpu_0x01000012/0x00000000": {
-      "not_real_macho": 47
+      "not_real_macho": 52
     },
     "cpu_0x01000012/0x80000000": {
       "not_real_macho": 7
     },
     "i386": {
-      "clean": 385,
-      "not_real_macho": 8,
-      "unsigned": 265
+      "clean": 317,
+      "not_real_macho": 7,
+      "unsigned": 273
     },
     "unknown": {
-      "not_real_macho": 26699
+      "not_real_macho": 27018
     },
     "x86_64": {
-      "clean": 16441,
+      "clean": 16192,
       "not_real_macho": 291,
-      "unsigned": 8820
+      "unsigned": 8752
     }
   },
-  "channel_label": "release-26.05 @ 764b790de1ca (2026-12-17)",
+  "channel_label": "release-26.05 @ ef82429495c6 (2026-12-19)",
   "coverage": {
-    "not_real_macho": 27760,
+    "not_real_macho": 28014,
     "page_size_zero_cds": 0,
     "scanner_errors": 0,
     "sha1_only_cds": 0
   },
-  "generated_at": "2026-12-17 07:40:17 UTC",
+  "generated_at": "2026-12-19 07:17:44 UTC",
   "other_sig_invalid": {
     "packages": 0,
     "slices": 0
   },
   "page_hash_mismatch": {
     "by_signature_class": {
-      "B7-real": 3,
+      "B7-real": 4,
       "C2": 133,
       "L": 61
     },
     "by_signer": {
-      "codesign_signed": 136,
+      "codesign_signed": 137,
       "linker_signed": 61
     },
-    "packages": 85,
+    "packages": 86,
     "packages_list": [
       "filen-cli-0.0.36",
       "gitlab-duo-8.89.0",
@@ -100,37 +100,37 @@
       "swift-5.10.1-lib",
       "tailwindcss_4-4.3.1",
       "teams-for-linux-2.11.1",
+      "teams-for-linux-2.17.1",
       "teams-for-linux-2.22.0",
       "teams-for-linux-2.23.0",
       "teams-for-linux-2.25.0",
       "teams-for-linux-2.29.0",
       "vscode-extension-kilocode-Kilo-Code-7.2.20"
     ],
-    "slices": 197
+    "slices": 198
   },
   "paths_by_status": {
-    "fetch_error": 2,
-    "no_narinfo": 219588,
-    "ok": 638878,
-    "parse_error": 6
+    "no_narinfo": 219807,
+    "ok": 639548,
+    "parse_error": 1
   },
-  "paths_scanned": 858474,
+  "paths_scanned": 859356,
   "slices_by_arch": {
-    "arm": 78,
-    "arm64": 871598,
-    "arm64e": 394,
-    "cpu_0x00000001/0x00000000": 6,
-    "cpu_0x00000002/0x00000000": 6,
-    "cpu_0x00000004/0x00000000": 6,
-    "cpu_0x00000005/0x00000000": 6,
-    "cpu_0x00000012/0x00000000": 299,
-    "cpu_0x00000012/0x0000000a": 42,
-    "cpu_0x00000012/0x00000064": 7,
-    "cpu_0x01000012/0x00000000": 47,
+    "arm": 77,
+    "arm64": 869093,
+    "arm64e": 400,
+    "cpu_0x00000001/0x00000000": 5,
+    "cpu_0x00000002/0x00000000": 5,
+    "cpu_0x00000004/0x00000000": 5,
+    "cpu_0x00000005/0x00000000": 5,
+    "cpu_0x00000012/0x00000000": 238,
+    "cpu_0x00000012/0x0000000a": 40,
+    "cpu_0x00000012/0x00000064": 5,
+    "cpu_0x01000012/0x00000000": 52,
     "cpu_0x01000012/0x80000000": 7,
-    "i386": 658,
-    "unknown": 26699,
-    "x86_64": 25552
+    "i386": 597,
+    "unknown": 27018,
+    "x86_64": 25235
   },
-  "slices_total": 925405
+  "slices_total": 922782
 }

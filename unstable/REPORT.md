@@ -1,17 +1,17 @@
-# NixOS/nixpkgs#507531 cache scan — nixpkgs-unstable @ 082643466abd (2026-12-17)
+# NixOS/nixpkgs#507531 cache scan — nixpkgs-unstable @ 1e69be93f906 (2026-12-19)
 
-Generated: 2026-12-17 07:41:15 UTC
+Generated: 2026-12-19 07:18:55 UTC
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| Store paths scanned | 3,502,380 |
-| Mach-O slices parsed | 2,302,031 |
-| Page-hash mismatches (slices) | 191 |
-| Page-hash mismatches (distinct packages) | 127 |
+| Store paths scanned | 3,516,009 |
+| Mach-O slices parsed | 2,346,208 |
+| Page-hash mismatches (slices) | 192 |
+| Page-hash mismatches (distinct packages) | 128 |
 |   of which linker-signed (flags=0x20002) | 85 |
-|   of which codesign-signed (flags=0x2) | 106 |
+|   of which codesign-signed (flags=0x2) | 107 |
 | Other signature-invalid (slices) | 3 |
 | Other signature-invalid (distinct packages) | 1 |
 | Type 2 — binaries linking a failing dylib | 0 |
@@ -22,20 +22,20 @@ Generated: 2026-12-17 07:41:15 UTC
 
 | Arch | Slices scanned | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned | Noise |
 |---|---:|---:|---:|---:|---:|---:|
-| `arm64` | 1,441,968 | 191 | 0 | 1,322,494 | 118,796 | 487 |
-| `arm64e` | 392 | 0 | 0 | 202 | 0 | 190 |
-| `x86_64` | 68,866 | 0 | 2 | 27,254 | 41,010 | 600 |
-| `i386` | 2,381 | 0 | 1 | 650 | 1,671 | 59 |
-| other/legacy (16 arch codes) | 788,424 | 0 | 0 | 9 | 690 | 787,725 |
+| `arm64` | 1,451,889 | 192 | 0 | 1,331,308 | 119,898 | 491 |
+| `arm64e` | 393 | 0 | 0 | 203 | 0 | 190 |
+| `x86_64` | 69,385 | 0 | 2 | 27,361 | 41,418 | 604 |
+| `i386` | 2,387 | 0 | 1 | 651 | 1,676 | 59 |
+| other/legacy (16 arch codes) | 822,154 | 0 | 0 | 9 | 690 | 821,455 |
 
 ## Fat vs thin Mach-O
 
 | Kind | Slices | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned |
 |---|---:|---:|---:|---:|---:|
-| thin | 1,458,721 | 119 | 3 | 1,305,834 | 151,646 |
-| fat | 843,310 | 72 | 0 | 44,775 | 10,521 |
+| thin | 1,468,815 | 120 | 3 | 1,314,513 | 153,060 |
+| fat | 877,393 | 72 | 0 | 45,019 | 10,622 |
 
-Unique fat binary files: 814,390 in 8,614 packages. 8 of those packages contain at least one failing fat slice.
+Unique fat binary files: 848,297 in 8,688 packages. 8 of those packages contain at least one failing fat slice.
 
 ## Failing packages (page-hash mismatch)
 
@@ -83,6 +83,7 @@ Sorted alphabetically by package name.
 | libtorch-2.9.0 | 1 | `/nix/store/gzwlq7lx91nkq3pnl8i851a4q9l8i8a6-libtorch-2.9.0` |
 | libtorch-2.9.0 | 1 | `/nix/store/h6ql1zp8qiz4s169bsalwkkhfycg40b6-libtorch-2.9.0` |
 | libtorch-2.9.0 | 1 | `/nix/store/l91spz32g5a5dzdcz18kb11a5b7xi9ks-libtorch-2.9.0` |
+| libtorch-2.9.0 | 1 | `/nix/store/mh9kcqgf2iy7cid7j0635igjlia8z5xq-libtorch-2.9.0` |
 | libtorch-2.9.0 | 1 | `/nix/store/p278z7iff1yqvl0vr5rhyn0dqvg8bp9f-libtorch-2.9.0` |
 | renovate-44.104.0 | 1 | `/nix/store/1gfc4cmliy8la1q68l67yh7d6r6mv4vr-renovate-44.104.0` |
 | renovate-44.104.0 | 1 | `/nix/store/4nik2aw4a45h5xss1snsciwj4kmij48y-renovate-44.104.0` |
@@ -183,11 +184,11 @@ Slices where the scanner found a structural signature problem (not a page-hash m
 
 | Category | Count |
 |---|---:|
-| `page_hash_mismatch` | 191 |
+| `page_hash_mismatch` | 192 |
 | `other_sig_invalid` | 3 |
-| `clean` (signed, verified) | 1,350,609 |
-| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 162,167 |
-| `not_real_macho` (Java .class, PPC big-endian, etc.) | 789,061 |
+| `clean` (signed, verified) | 1,359,532 |
+| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 163,682 |
+| `not_real_macho` (Java .class, PPC big-endian, etc.) | 822,799 |
 | `scanner_error` | 0 |
 
 ## Load-time transitive broken binaries
@@ -198,7 +199,7 @@ Binaries whose own code signatures are valid but which dyld cannot map at proces
 |---|---:|
 | Binaries that link at least one failing dylib | 0 |
 | Distinct packages containing such binaries | 0 |
-| Failing dylibs that serve as seeds | 80 |
+| Failing dylibs that serve as seeds | 81 |
 | Total (binary, failing-dylib) pairs | 0 |
 
 Full detail: [`load-time-dependents.csv`](load-time-dependents.csv) (one row per `(binary, linked_failing_dylib)` pair).
@@ -213,7 +214,7 @@ Default view excludes `propagatedBuildInputs` / `propagatedNativeBuildInputs` ed
 | Packages with failing seeds in declared build/check inputs (default view) | 0 |
 | Total direct-edge rows (default view) | 0 |
 | Total rows including propagated edges | 0 |
-| Distinct failing seeds | 127 |
+| Distinct failing seeds | 128 |
 
 Full detail: [`build-time-dependents.csv`](build-time-dependents.csv) (one row per `(dependent, edge_kind, seed)` tuple; `in_default_view=true` marks default-filter rows).
 
