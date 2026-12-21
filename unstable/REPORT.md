@@ -1,13 +1,13 @@
-# NixOS/nixpkgs#507531 cache scan — nixpkgs-unstable @ 1e69be93f906 (2026-12-19)
+# NixOS/nixpkgs#507531 cache scan — nixpkgs-unstable @ 1e69be93f906 (2026-12-21)
 
-Generated: 2026-12-19 07:18:55 UTC
+Generated: 2026-12-21 07:18:34 UTC
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
 | Store paths scanned | 3,516,009 |
-| Mach-O slices parsed | 2,346,208 |
+| Mach-O slices parsed | 2,346,071 |
 | Page-hash mismatches (slices) | 192 |
 | Page-hash mismatches (distinct packages) | 128 |
 |   of which linker-signed (flags=0x20002) | 85 |
@@ -22,7 +22,7 @@ Generated: 2026-12-19 07:18:55 UTC
 
 | Arch | Slices scanned | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned | Noise |
 |---|---:|---:|---:|---:|---:|---:|
-| `arm64` | 1,451,889 | 192 | 0 | 1,331,308 | 119,898 | 491 |
+| `arm64` | 1,451,752 | 192 | 0 | 1,331,175 | 119,894 | 491 |
 | `arm64e` | 393 | 0 | 0 | 203 | 0 | 190 |
 | `x86_64` | 69,385 | 0 | 2 | 27,361 | 41,418 | 604 |
 | `i386` | 2,387 | 0 | 1 | 651 | 1,676 | 59 |
@@ -32,7 +32,7 @@ Generated: 2026-12-19 07:18:55 UTC
 
 | Kind | Slices | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned |
 |---|---:|---:|---:|---:|---:|
-| thin | 1,468,815 | 120 | 3 | 1,314,513 | 153,060 |
+| thin | 1,468,678 | 120 | 3 | 1,314,380 | 153,056 |
 | fat | 877,393 | 72 | 0 | 45,019 | 10,622 |
 
 Unique fat binary files: 848,297 in 8,688 packages. 8 of those packages contain at least one failing fat slice.
@@ -186,8 +186,8 @@ Slices where the scanner found a structural signature problem (not a page-hash m
 |---|---:|
 | `page_hash_mismatch` | 192 |
 | `other_sig_invalid` | 3 |
-| `clean` (signed, verified) | 1,359,532 |
-| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 163,682 |
+| `clean` (signed, verified) | 1,359,399 |
+| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 163,678 |
 | `not_real_macho` (Java .class, PPC big-endian, etc.) | 822,799 |
 | `scanner_error` | 0 |
 

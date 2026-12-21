@@ -1,13 +1,13 @@
-# NixOS/nixpkgs#507531 cache scan — nixpkgs-26.05-darwin @ ef82429495c6 (2026-12-19)
+# NixOS/nixpkgs#507531 cache scan — nixpkgs-26.05-darwin @ b0d2254668e0 (2026-12-21)
 
-Generated: 2026-12-19 07:17:01 UTC
+Generated: 2026-12-21 07:17:08 UTC
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| Store paths scanned | 1,200,053 |
-| Mach-O slices parsed | 1,789,334 |
+| Store paths scanned | 1,200,770 |
+| Mach-O slices parsed | 1,790,209 |
 | Page-hash mismatches (slices) | 426 |
 | Page-hash mismatches (distinct packages) | 157 |
 |   of which linker-signed (flags=0x20002) | 72 |
@@ -22,9 +22,9 @@ Generated: 2026-12-19 07:17:01 UTC
 
 | Arch | Slices scanned | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned | Noise |
 |---|---:|---:|---:|---:|---:|---:|
-| `arm64` | 864,932 | 237 | 0 | 793,498 | 71,039 | 158 |
+| `arm64` | 865,372 | 237 | 0 | 793,936 | 71,041 | 158 |
 | `arm64e` | 455 | 0 | 0 | 175 | 0 | 280 |
-| `x86_64` | 868,991 | 189 | 0 | 60,606 | 807,816 | 380 |
+| `x86_64` | 869,426 | 189 | 0 | 60,624 | 808,233 | 380 |
 | `i386` | 1,390 | 0 | 0 | 793 | 583 | 14 |
 | other/legacy (11 arch codes) | 53,566 | 0 | 0 | 14 | 56 | 53,496 |
 
@@ -32,10 +32,10 @@ Generated: 2026-12-19 07:17:01 UTC
 
 | Kind | Slices | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned |
 |---|---:|---:|---:|---:|---:|
-| thin | 1,688,737 | 120 | 0 | 813,851 | 874,752 |
-| fat | 100,597 | 306 | 0 | 41,235 | 4,742 |
+| thin | 1,689,576 | 120 | 0 | 814,271 | 875,171 |
+| fat | 100,633 | 306 | 0 | 41,271 | 4,742 |
 
-Unique fat binary files: 76,331 in 4,776 packages. 37 of those packages contain at least one failing fat slice.
+Unique fat binary files: 76,349 in 4,778 packages. 37 of those packages contain at least one failing fat slice.
 
 ## Failing packages (page-hash mismatch)
 
@@ -207,8 +207,8 @@ Sorted alphabetically by package name.
 |---|---:|
 | `page_hash_mismatch` | 426 |
 | `other_sig_invalid` | 0 |
-| `clean` (signed, verified) | 855,086 |
-| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 879,494 |
+| `clean` (signed, verified) | 855,542 |
+| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 879,913 |
 | `not_real_macho` (Java .class, PPC big-endian, etc.) | 54,328 |
 | `scanner_error` | 0 |
 
