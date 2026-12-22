@@ -79,14 +79,14 @@
       "unsigned": 41418
     }
   },
-  "channel_label": "nixpkgs-unstable @ 1e69be93f906 (2026-12-21)",
+  "channel_label": "nixpkgs-unstable @ 1e69be93f906 (2026-12-22)",
   "coverage": {
     "not_real_macho": 822799,
     "page_size_zero_cds": 0,
     "scanner_errors": 0,
     "sha1_only_cds": 0
   },
-  "generated_at": "2026-12-21 07:18:34 UTC",
+  "generated_at": "2026-12-22 07:19:39 UTC",
   "other_sig_invalid": {
     "packages": 1,
     "slices": 3
