@@ -1,13 +1,13 @@
-# NixOS/nixpkgs#507531 cache scan — nixpkgs-26.05-darwin @ 923944ccabcd (2026-12-22)
+# NixOS/nixpkgs#507531 cache scan — nixpkgs-26.05-darwin @ 259ae4a2cbbd (2026-12-23)
 
-Generated: 2026-12-22 07:18:17 UTC
+Generated: 2026-12-23 07:19:20 UTC
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| Store paths scanned | 1,200,875 |
-| Mach-O slices parsed | 1,791,013 |
+| Store paths scanned | 1,200,922 |
+| Mach-O slices parsed | 1,791,113 |
 | Page-hash mismatches (slices) | 426 |
 | Page-hash mismatches (distinct packages) | 157 |
 |   of which linker-signed (flags=0x20002) | 72 |
@@ -22,9 +22,9 @@ Generated: 2026-12-22 07:18:17 UTC
 
 | Arch | Slices scanned | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned | Noise |
 |---|---:|---:|---:|---:|---:|---:|
-| `arm64` | 865,774 | 237 | 0 | 794,243 | 71,136 | 158 |
+| `arm64` | 865,832 | 237 | 0 | 794,301 | 71,136 | 158 |
 | `arm64e` | 455 | 0 | 0 | 175 | 0 | 280 |
-| `x86_64` | 869,828 | 189 | 0 | 60,624 | 808,635 | 380 |
+| `x86_64` | 869,870 | 189 | 0 | 60,624 | 808,677 | 380 |
 | `i386` | 1,390 | 0 | 0 | 793 | 583 | 14 |
 | other/legacy (11 arch codes) | 53,566 | 0 | 0 | 14 | 56 | 53,496 |
 
@@ -32,7 +32,7 @@ Generated: 2026-12-22 07:18:17 UTC
 
 | Kind | Slices | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned |
 |---|---:|---:|---:|---:|---:|
-| thin | 1,690,380 | 120 | 0 | 814,578 | 875,668 |
+| thin | 1,690,480 | 120 | 0 | 814,636 | 875,710 |
 | fat | 100,633 | 306 | 0 | 41,271 | 4,742 |
 
 Unique fat binary files: 76,349 in 4,778 packages. 37 of those packages contain at least one failing fat slice.
@@ -207,8 +207,8 @@ Sorted alphabetically by package name.
 |---|---:|
 | `page_hash_mismatch` | 426 |
 | `other_sig_invalid` | 0 |
-| `clean` (signed, verified) | 855,849 |
-| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 880,410 |
+| `clean` (signed, verified) | 855,907 |
+| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 880,452 |
 | `not_real_macho` (Java .class, PPC big-endian, etc.) | 54,328 |
 | `scanner_error` | 0 |
 
