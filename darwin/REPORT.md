@@ -1,16 +1,16 @@
-# NixOS/nixpkgs#507531 cache scan — nixpkgs-26.05-darwin @ 259ae4a2cbbd (2026-12-23)
+# NixOS/nixpkgs#507531 cache scan — nixpkgs-26.05-darwin @ 53dc3c6c90f6 (2026-12-26)
 
-Generated: 2026-12-23 07:19:20 UTC
+Generated: 2026-12-26 07:20:29 UTC
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| Store paths scanned | 1,200,922 |
-| Mach-O slices parsed | 1,791,113 |
-| Page-hash mismatches (slices) | 426 |
-| Page-hash mismatches (distinct packages) | 157 |
-|   of which linker-signed (flags=0x20002) | 72 |
+| Store paths scanned | 1,201,061 |
+| Mach-O slices parsed | 1,793,425 |
+| Page-hash mismatches (slices) | 428 |
+| Page-hash mismatches (distinct packages) | 159 |
+|   of which linker-signed (flags=0x20002) | 74 |
 |   of which codesign-signed (flags=0x2) | 354 |
 | Other signature-invalid (slices) | 0 |
 | Other signature-invalid (distinct packages) | 0 |
@@ -22,20 +22,20 @@ Generated: 2026-12-23 07:19:20 UTC
 
 | Arch | Slices scanned | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned | Noise |
 |---|---:|---:|---:|---:|---:|---:|
-| `arm64` | 865,832 | 237 | 0 | 794,301 | 71,136 | 158 |
+| `arm64` | 867,000 | 239 | 0 | 795,114 | 71,489 | 158 |
 | `arm64e` | 455 | 0 | 0 | 175 | 0 | 280 |
-| `x86_64` | 869,870 | 189 | 0 | 60,624 | 808,677 | 380 |
-| `i386` | 1,390 | 0 | 0 | 793 | 583 | 14 |
+| `x86_64` | 871,008 | 189 | 0 | 60,845 | 809,594 | 380 |
+| `i386` | 1,396 | 0 | 0 | 793 | 589 | 14 |
 | other/legacy (11 arch codes) | 53,566 | 0 | 0 | 14 | 56 | 53,496 |
 
 ## Fat vs thin Mach-O
 
 | Kind | Slices | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned |
 |---|---:|---:|---:|---:|---:|
-| thin | 1,690,480 | 120 | 0 | 814,636 | 875,710 |
-| fat | 100,633 | 306 | 0 | 41,271 | 4,742 |
+| thin | 1,692,708 | 122 | 0 | 815,622 | 876,950 |
+| fat | 100,717 | 306 | 0 | 41,319 | 4,778 |
 
-Unique fat binary files: 76,349 in 4,778 packages. 37 of those packages contain at least one failing fat slice.
+Unique fat binary files: 76,391 in 4,794 packages. 37 of those packages contain at least one failing fat slice.
 
 ## Failing packages (page-hash mismatch)
 
@@ -89,6 +89,7 @@ Sorted alphabetically by package name.
 | httptoolkit-1.27.1 | 1 | `/nix/store/9wp1shrsad0aws4g7619q3h5ld0cp9n3-httptoolkit-1.27.1` |
 | httptoolkit-1.27.1 | 1 | `/nix/store/bl45i4hnmy4xg7vcg9y4lf1gnqsi2cmw-httptoolkit-1.27.1` |
 | httptoolkit-1.27.1 | 1 | `/nix/store/gjg0127c5nl8prsq36g504hfnqzyp3av-httptoolkit-1.27.1` |
+| httptoolkit-1.27.1 | 1 | `/nix/store/kl74whf9vwhjajz2vg73q5dzq0ap17vy-httptoolkit-1.27.1` |
 | httptoolkit-1.27.1 | 1 | `/nix/store/x09cnkw5mrbwpi24xsr38691saccr7a6-httptoolkit-1.27.1` |
 | httptoolkit-1.27.1 | 1 | `/nix/store/zbn6awln5lgykd27d06fdj4nwz844wwh-httptoolkit-1.27.1` |
 | libtorch-2.9.0 | 1 | `/nix/store/hclj167mjxz756a4irwl7w3ln0m996l5-libtorch-2.9.0` |
@@ -182,6 +183,7 @@ Sorted alphabetically by package name.
 | teams-for-linux-2.25.0 | 1 | `/nix/store/4kwfkpfkvbaxmxsha6nal27r8723fx6p-teams-for-linux-2.25.0` |
 | teams-for-linux-2.25.0 | 1 | `/nix/store/axjjfhd4izws60sigb9fmcrkdvlhb5dn-teams-for-linux-2.25.0` |
 | teams-for-linux-2.25.0 | 1 | `/nix/store/s5clv8n9gi844rc9384vwda8zcjfpirl-teams-for-linux-2.25.0` |
+| teams-for-linux-2.29.0 | 1 | `/nix/store/9rlhrb3cpxyghayln1h3zfxnsl4mlbzq-teams-for-linux-2.29.0` |
 | teams-for-linux-2.29.0 | 1 | `/nix/store/jwjs5vx6pc7zcl3r018v1i9d4711ng6z-teams-for-linux-2.29.0` |
 | teams-for-linux-2.29.0 | 1 | `/nix/store/k4k3jhivxqm0v9wnflwy4km75v7rlxq4-teams-for-linux-2.29.0` |
 | teams-for-linux-2.29.0 | 1 | `/nix/store/xfbg58p797f1ha3gdak87k97il8zkq77-teams-for-linux-2.29.0` |
@@ -205,10 +207,10 @@ Sorted alphabetically by package name.
 
 | Category | Count |
 |---|---:|
-| `page_hash_mismatch` | 426 |
+| `page_hash_mismatch` | 428 |
 | `other_sig_invalid` | 0 |
-| `clean` (signed, verified) | 855,907 |
-| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 880,452 |
+| `clean` (signed, verified) | 856,941 |
+| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 881,728 |
 | `not_real_macho` (Java .class, PPC big-endian, etc.) | 54,328 |
 | `scanner_error` | 0 |
 
@@ -235,7 +237,7 @@ Default view excludes `propagatedBuildInputs` / `propagatedNativeBuildInputs` ed
 | Packages with failing seeds in declared build/check inputs (default view) | 1 |
 | Total direct-edge rows (default view) | 1 |
 | Total rows including propagated edges | 1 |
-| Distinct failing seeds | 157 |
+| Distinct failing seeds | 159 |
 
 Edges by kind (default view only):
 

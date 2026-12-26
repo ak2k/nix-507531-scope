@@ -1,9 +1,9 @@
 {
   "buckets": {
-    "clean": 855907,
+    "clean": 856941,
     "not_real_macho": 54328,
-    "page_hash_mismatch": 426,
-    "unsigned": 880452
+    "page_hash_mismatch": 428,
+    "unsigned": 881728
   },
   "buckets_by_arch": {
     "arm": {
@@ -11,10 +11,10 @@
       "unsigned": 42
     },
     "arm64": {
-      "clean": 794301,
+      "clean": 795114,
       "not_real_macho": 158,
-      "page_hash_mismatch": 237,
-      "unsigned": 71136
+      "page_hash_mismatch": 239,
+      "unsigned": 71489
     },
     "arm64e": {
       "clean": 175,
@@ -50,26 +50,26 @@
     "i386": {
       "clean": 793,
       "not_real_macho": 14,
-      "unsigned": 583
+      "unsigned": 589
     },
     "unknown": {
       "not_real_macho": 52614
     },
     "x86_64": {
-      "clean": 60624,
+      "clean": 60845,
       "not_real_macho": 380,
       "page_hash_mismatch": 189,
-      "unsigned": 808677
+      "unsigned": 809594
     }
   },
-  "channel_label": "nixpkgs-26.05-darwin @ 259ae4a2cbbd (2026-12-23)",
+  "channel_label": "nixpkgs-26.05-darwin @ 53dc3c6c90f6 (2026-12-26)",
   "coverage": {
     "not_real_macho": 54328,
     "page_size_zero_cds": 0,
     "scanner_errors": 0,
     "sha1_only_cds": 0
   },
-  "generated_at": "2026-12-23 07:19:20 UTC",
+  "generated_at": "2026-12-26 07:20:29 UTC",
   "other_sig_invalid": {
     "packages": 0,
     "slices": 0
@@ -79,13 +79,13 @@
       "B7-empty": 18,
       "B7-real": 23,
       "C2": 313,
-      "L": 72
+      "L": 74
     },
     "by_signer": {
       "codesign_signed": 354,
-      "linker_signed": 72
+      "linker_signed": 74
     },
-    "packages": 157,
+    "packages": 159,
     "packages_list": [
       "avalonia-ilspy-7.2-rc",
       "filen-cli-0.0.36",
@@ -109,17 +109,17 @@
       "teams-for-linux-2.29.0",
       "vscode-extension-kilocode-Kilo-Code-7.2.20"
     ],
-    "slices": 426
+    "slices": 428
   },
   "paths_by_status": {
     "fetch_error": 4,
-    "ok": 1200908,
+    "ok": 1201047,
     "parse_error": 10
   },
-  "paths_scanned": 1200922,
+  "paths_scanned": 1201061,
   "slices_by_arch": {
     "arm": 56,
-    "arm64": 865832,
+    "arm64": 867000,
     "arm64e": 455,
     "cpu_0x00000001/0x00000000": 14,
     "cpu_0x00000002/0x00000000": 14,
@@ -130,9 +130,9 @@
     "cpu_0x00000012/0x00000064": 14,
     "cpu_0x01000012/0x00000000": 112,
     "cpu_0x01000012/0x80000000": 14,
-    "i386": 1390,
+    "i386": 1396,
     "unknown": 52614,
-    "x86_64": 869870
+    "x86_64": 871008
   },
-  "slices_total": 1791113
+  "slices_total": 1793425
 }

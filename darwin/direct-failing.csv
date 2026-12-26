@@ -363,6 +363,7 @@ store_path,path,arch,size,linker_signed,cd_flags,page_size,n_code_slots,code_lim
 /nix/store/y5j4ig4ydlas4fa9igg0z5vz3hlf1778-teams-for-linux-2.29.0,Applications/teams-for-linux.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework,arm64,203855360,True,131074,4096,49384,202274928,1,38783,158855168,thin,0,False,False,0,L
 /nix/store/zbn6awln5lgykd27d06fdj4nwz844wwh-httptoolkit-1.27.1,Applications/HTTP Toolkit.app/Contents/Frameworks/Electron Framework.framework/Electron Framework,arm64,196511312,True,131074,4096,47605,194987808,1,37336,152928256,thin,0,False,False,0,L
 /nix/store/3575v234n3r11q8047g6jb1pwa6s1gpb-gitlab-duo-8.89.0,bin/.duo-wrapped,x86_64,83971888,False,2,4096,16535,67724080,56,0,0,thin,8,True,True,0,B7-empty
+/nix/store/9rlhrb3cpxyghayln1h3zfxnsl4mlbzq-teams-for-linux-2.29.0,Applications/teams-for-linux.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework,arm64,203814064,True,131074,4096,49374,202233952,1,38731,158642176,thin,0,False,False,0,L
 /nix/store/4j2sgj1x9vc40x61iz99lriyzbz9lldn-vscode-extension-kilocode-Kilo-Code-7.2.20,share/vscode/extensions/kilocode.Kilo-Code/bin/kilo,arm64,102332704,True,131074,4096,24786,101520112,1,24785,101519360,thin,0,False,False,0,L
 /nix/store/iz59kqpk17w1dag1c2knnv8902wsd25h-gitlab-duo-8.89.0,bin/.duo-wrapped,x86_64,83971888,False,2,4096,16535,67724080,56,0,0,thin,8,True,True,0,B7-empty
 /nix/store/3y4p51ky7ybivbj9pq0mp7n573mqlfr0-avalonia-ilspy-7.2-rc,lib/avalonia-ilspy/libAvaloniaNative.dylib,x86_64,950432,False,2,4096,107,436128,1,0,0,fat32,8,False,False,0,C2
@@ -400,6 +401,7 @@ store_path,path,arch,size,linker_signed,cd_flags,page_size,n_code_slots,code_lim
 /nix/store/k4k3jhivxqm0v9wnflwy4km75v7rlxq4-teams-for-linux-2.29.0,Applications/teams-for-linux.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework,arm64,203341488,True,131074,4096,49260,201765024,1,38669,158388224,thin,0,False,False,0,L
 /nix/store/gjg0127c5nl8prsq36g504hfnqzyp3av-httptoolkit-1.27.1,Applications/HTTP Toolkit.app/Contents/Frameworks/Electron Framework.framework/Electron Framework,arm64,196296576,True,131074,4096,47553,194774736,1,37283,152711168,thin,0,False,False,0,L
 /nix/store/iv7h4gny92g0f7r8978ypkhcjk917vj0-gitlab-duo-8.89.0,bin/.duo-wrapped,x86_64,83971888,False,2,4096,16535,67724080,56,0,0,thin,8,True,True,0,B7-empty
+/nix/store/kl74whf9vwhjajz2vg73q5dzq0ap17vy-httptoolkit-1.27.1,Applications/HTTP Toolkit.app/Contents/Frameworks/Electron Framework.framework/Electron Framework,arm64,197609904,True,131074,4096,47871,196077888,1,37535,153743360,thin,0,False,False,0,L
 /nix/store/wz5br160dmx8af0jp5y9vgkbyy9khnbh-swift-5.10.1-lib,lib/swift/macosx/libswiftDistributed.dylib,arm64,203264,False,2,4096,45,184176,1,0,0,fat32,8,False,False,0,C2
 /nix/store/wz5br160dmx8af0jp5y9vgkbyy9khnbh-swift-5.10.1-lib,lib/swift/macosx/libswiftObservation.dylib,arm64,161648,False,2,4096,35,142880,1,0,0,fat32,8,False,False,0,C2
 /nix/store/wz5br160dmx8af0jp5y9vgkbyy9khnbh-swift-5.10.1-lib,lib/swift/macosx/libswiftRegexBuilder.dylib,arm64,177344,False,2,4096,39,158448,1,0,0,fat32,8,False,False,0,C2

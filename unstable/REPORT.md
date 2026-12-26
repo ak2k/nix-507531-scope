@@ -1,17 +1,17 @@
-# NixOS/nixpkgs#507531 cache scan — nixpkgs-unstable @ 1e69be93f906 (2026-12-23)
+# NixOS/nixpkgs#507531 cache scan — nixpkgs-unstable @ c6886d43ba48 (2026-12-26)
 
-Generated: 2026-12-23 07:20:51 UTC
+Generated: 2026-12-26 07:22:12 UTC
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| Store paths scanned | 3,516,009 |
-| Mach-O slices parsed | 2,346,208 |
-| Page-hash mismatches (slices) | 192 |
-| Page-hash mismatches (distinct packages) | 128 |
-|   of which linker-signed (flags=0x20002) | 85 |
-|   of which codesign-signed (flags=0x2) | 107 |
+| Store paths scanned | 3,804,231 |
+| Mach-O slices parsed | 2,527,135 |
+| Page-hash mismatches (slices) | 196 |
+| Page-hash mismatches (distinct packages) | 132 |
+|   of which linker-signed (flags=0x20002) | 88 |
+|   of which codesign-signed (flags=0x2) | 108 |
 | Other signature-invalid (slices) | 3 |
 | Other signature-invalid (distinct packages) | 1 |
 | Type 2 — binaries linking a failing dylib | 0 |
@@ -22,20 +22,20 @@ Generated: 2026-12-23 07:20:51 UTC
 
 | Arch | Slices scanned | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned | Noise |
 |---|---:|---:|---:|---:|---:|---:|
-| `arm64` | 1,451,889 | 192 | 0 | 1,331,308 | 119,898 | 491 |
-| `arm64e` | 393 | 0 | 0 | 203 | 0 | 190 |
-| `x86_64` | 69,385 | 0 | 2 | 27,361 | 41,418 | 604 |
-| `i386` | 2,387 | 0 | 1 | 651 | 1,676 | 59 |
-| other/legacy (16 arch codes) | 822,154 | 0 | 0 | 9 | 690 | 821,455 |
+| `arm64` | 1,563,976 | 196 | 0 | 1,432,320 | 130,927 | 533 |
+| `arm64e` | 451 | 0 | 0 | 235 | 0 | 216 |
+| `x86_64` | 73,923 | 0 | 2 | 29,367 | 43,889 | 665 |
+| `i386` | 2,596 | 0 | 1 | 723 | 1,810 | 62 |
+| other/legacy (16 arch codes) | 886,189 | 0 | 0 | 10 | 756 | 885,423 |
 
 ## Fat vs thin Mach-O
 
 | Kind | Slices | Page-hash mismatch | Other sig-invalid | Clean (signed) | Unsigned |
 |---|---:|---:|---:|---:|---:|
-| thin | 1,468,815 | 120 | 3 | 1,314,513 | 153,060 |
-| fat | 877,393 | 72 | 0 | 45,019 | 10,622 |
+| thin | 1,581,503 | 124 | 3 | 1,414,016 | 166,124 |
+| fat | 945,632 | 72 | 0 | 48,639 | 11,258 |
 
-Unique fat binary files: 848,297 in 8,688 packages. 8 of those packages contain at least one failing fat slice.
+Unique fat binary files: 914,260 in 9,273 packages. 8 of those packages contain at least one failing fat slice.
 
 ## Failing packages (page-hash mismatch)
 
@@ -48,6 +48,7 @@ Sorted alphabetically by package name.
 | blockbench-5.2.2 | 1 | `/nix/store/jkw6m60cpax5dcz11fkb0faml5hn1wcy-blockbench-5.2.2` |
 | blockbench-5.2.2 | 1 | `/nix/store/krb4kqffjd96bj0jw9961r5a6672h2ll-blockbench-5.2.2` |
 | blockbench-5.2.2 | 1 | `/nix/store/nl84y3i47p01jlb380wckrjyd5fszppq-blockbench-5.2.2` |
+| blockbench-5.2.4 | 1 | `/nix/store/5rmyac1amvfk039fccbji1wal3kmnyfl-blockbench-5.2.4` |
 | filen-cli-0.0.36 | 1 | `/nix/store/5g52w7dv6mll9f37aqgl79mwwprmmbi4-filen-cli-0.0.36` |
 | filen-cli-0.0.36 | 1 | `/nix/store/h3hiral71d200cywyklf3w2672q7fkfc-filen-cli-0.0.36` |
 | filen-cli-0.0.36 | 1 | `/nix/store/x9lq8fx27pyy9rk8yhgwj5cgk4i6k5va-filen-cli-0.0.36` |
@@ -68,6 +69,7 @@ Sorted alphabetically by package name.
 | httptoolkit-1.27.1 | 1 | `/nix/store/djmm18j193lmbq35g7673nm84qpcqawk-httptoolkit-1.27.1` |
 | httptoolkit-1.27.1 | 1 | `/nix/store/f7zzmf2xf6myf3a944p6mlk055sidpak-httptoolkit-1.27.1` |
 | httptoolkit-1.27.1 | 1 | `/nix/store/favv764pxkhnw6cg44drbvpj9f4maknp-httptoolkit-1.27.1` |
+| httptoolkit-1.27.1 | 1 | `/nix/store/h2lrkzh7ga0ywxi7ascvw9w9z8jsznz8-httptoolkit-1.27.1` |
 | httptoolkit-1.27.1 | 1 | `/nix/store/jp8kqi3l47bspy52iklxkjqzf2c9zfx3-httptoolkit-1.27.1` |
 | httptoolkit-1.27.1 | 1 | `/nix/store/m6xwwdwgp8bvxp4lik7fva4vlpznv5cq-httptoolkit-1.27.1` |
 | httptoolkit-1.27.1 | 1 | `/nix/store/sraxskr0r0ng1776d9lm24h1anw7h4sq-httptoolkit-1.27.1` |
@@ -83,6 +85,7 @@ Sorted alphabetically by package name.
 | libtorch-2.9.0 | 1 | `/nix/store/gzwlq7lx91nkq3pnl8i851a4q9l8i8a6-libtorch-2.9.0` |
 | libtorch-2.9.0 | 1 | `/nix/store/h6ql1zp8qiz4s169bsalwkkhfycg40b6-libtorch-2.9.0` |
 | libtorch-2.9.0 | 1 | `/nix/store/l91spz32g5a5dzdcz18kb11a5b7xi9ks-libtorch-2.9.0` |
+| libtorch-2.9.0 | 1 | `/nix/store/m3368a7056vqg3d8kzas7c4qg1fxjyyx-libtorch-2.9.0` |
 | libtorch-2.9.0 | 1 | `/nix/store/mh9kcqgf2iy7cid7j0635igjlia8z5xq-libtorch-2.9.0` |
 | libtorch-2.9.0 | 1 | `/nix/store/p278z7iff1yqvl0vr5rhyn0dqvg8bp9f-libtorch-2.9.0` |
 | renovate-44.104.0 | 1 | `/nix/store/1gfc4cmliy8la1q68l67yh7d6r6mv4vr-renovate-44.104.0` |
@@ -162,6 +165,7 @@ Sorted alphabetically by package name.
 | teams-for-linux-2.32.1 | 1 | `/nix/store/xf4pls2kjycbpl4wq2knpw7fnpnsg932-teams-for-linux-2.32.1` |
 | teams-for-linux-2.33.1 | 1 | `/nix/store/nis1srzc3rir4d4wrs7wdi84jz287i95-teams-for-linux-2.33.1` |
 | teams-for-linux-2.34.0 | 1 | `/nix/store/b9pgqqywjsakcsi6bnl1qb6f4h83hxqx-teams-for-linux-2.34.0` |
+| teams-for-linux-2.35.1 | 1 | `/nix/store/gm3yy5s6d7cimbl8x59k84zyx3g8w1fa-teams-for-linux-2.35.1` |
 | vscode-extension-kilocode-Kilo-Code-7.4.16 | 1 | `/nix/store/f2r9lh1sch92zfl1dd41b6cvp6hzj4v7-vscode-extension-kilocode-Kilo-Code-7.4.16` |
 | vscode-extension-kilocode-Kilo-Code-7.4.16 | 1 | `/nix/store/smhfspqikyayf45jpz86rj9lbi6lmyc7-vscode-extension-kilocode-Kilo-Code-7.4.16` |
 | vscode-extension-kilocode-Kilo-Code-7.5.9 | 1 | `/nix/store/hdlfqcx3g1z1wqjh7cyy1krj1wsbqdbi-vscode-extension-kilocode-Kilo-Code-7.5.9` |
@@ -184,11 +188,11 @@ Slices where the scanner found a structural signature problem (not a page-hash m
 
 | Category | Count |
 |---|---:|
-| `page_hash_mismatch` | 192 |
+| `page_hash_mismatch` | 196 |
 | `other_sig_invalid` | 3 |
-| `clean` (signed, verified) | 1,359,532 |
-| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 163,682 |
-| `not_real_macho` (Java .class, PPC big-endian, etc.) | 822,799 |
+| `clean` (signed, verified) | 1,462,655 |
+| `unsigned` (Mach-O without LC_CODE_SIGNATURE) | 177,382 |
+| `not_real_macho` (Java .class, PPC big-endian, etc.) | 886,899 |
 | `scanner_error` | 0 |
 
 ## Load-time transitive broken binaries
@@ -199,7 +203,7 @@ Binaries whose own code signatures are valid but which dyld cannot map at proces
 |---|---:|
 | Binaries that link at least one failing dylib | 0 |
 | Distinct packages containing such binaries | 0 |
-| Failing dylibs that serve as seeds | 81 |
+| Failing dylibs that serve as seeds | 82 |
 | Total (binary, failing-dylib) pairs | 0 |
 
 Full detail: [`load-time-dependents.csv`](load-time-dependents.csv) (one row per `(binary, linked_failing_dylib)` pair).
@@ -214,7 +218,7 @@ Default view excludes `propagatedBuildInputs` / `propagatedNativeBuildInputs` ed
 | Packages with failing seeds in declared build/check inputs (default view) | 0 |
 | Total direct-edge rows (default view) | 0 |
 | Total rows including propagated edges | 0 |
-| Distinct failing seeds | 128 |
+| Distinct failing seeds | 132 |
 
 Full detail: [`build-time-dependents.csv`](build-time-dependents.csv) (one row per `(dependent, edge_kind, seed)` tuple; `in_default_view=true` marks default-filter rows).
 
